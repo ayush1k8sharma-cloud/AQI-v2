@@ -24,14 +24,17 @@ k, ki = m.kpis(pb), m.kpis(india)
 stub = s[s["month"].isin([10, 11])]
 rest = s[~s["month"].isin([10, 11])]
 cols = st.columns(4)
-ui.kpi(cols[0], "Punjab median AQI", f"{k['median_aqi']:.0f}", f"India: {ki['median_aqi']:.0f}")
-ui.kpi(cols[1], "Stations", f"{k['stations']}", f"{ui.fmt_int(k['station_days'])} scored days")
+ui.kpi(cols[0], "Punjab median AQI", f"{k['median_aqi']:.0f}", f"India: {ki['median_aqi']:.0f}",
+       tone=ui.aqi_tone(k["median_aqi"]))
+ui.kpi(cols[1], "Stations", f"{k['stations']}", f"{ui.fmt_int(k['station_days'])} scored days", tone="teal")
 ui.kpi(cols[2], "Oct–Nov median", f"{stub['aqi'].median():.0f}" if len(stub) else "—",
-       f"rest of year: {rest['aqi'].median():.0f}" if len(rest) else "")
-ui.kpi(cols[3], "Days Poor or worse", f"{k['poor_or_worse']:.0%}", f"India: {ki['poor_or_worse']:.0%}")
+       f"rest of year: {rest['aqi'].median():.0f}" if len(rest) else "",
+       tone=ui.aqi_tone(stub["aqi"].median()) if len(stub) else "orange")
+ui.kpi(cols[3], "Days Poor or worse", f"{k['poor_or_worse']:.0%}", f"India: {ki['poor_or_worse']:.0%}",
+       tone="rose")
 
 c1, c2 = st.columns([3, 2])
-with c1.container(border=True):
+with ui.card(c1):
     st.subheader("Punjab vs India, through the year")
     a = m.monthly_profile(pb).assign(where="Punjab")
     b = m.monthly_profile(india).assign(where="All India")
@@ -41,7 +44,7 @@ with c1.container(border=True):
     fig.add_vrect(x0=8.5, x1=10.5, fillcolor="#E07B39", opacity=0.12, line_width=0,
                   annotation_text="stubble-burning season", annotation_position="top left")
     ui.chart(fig, 380)
-with c2.container(border=True):
+with ui.card(c2):
     st.subheader("Cities")
     cr = (s.groupby("city", observed=True)
           .agg(median_aqi=("aqi", "median"), stations=("station_code", "nunique"), days=("aqi", "size"))
@@ -52,7 +55,7 @@ with c2.container(border=True):
     fig.update_layout(yaxis=dict(autorange="reversed"))
     ui.chart(fig, 380)
 
-with st.container(border=True):
+with ui.card():
     st.subheader("November, year by year")
     nov = s[s["month"] == 11].groupby("year").agg(aqi=("aqi", "median"), stations=("station_code", "nunique"),
                                                   days=("aqi", "size")).reset_index()

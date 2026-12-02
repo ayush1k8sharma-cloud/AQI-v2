@@ -18,7 +18,7 @@ if m.scored(df).empty:
     st.stop()
 
 c1, c2 = st.columns(2)
-with c1.container(border=True):
+with ui.card(c1):
     st.subheader("States")
     sr = m.state_ranking(df)
     fig = px.bar(sr, x="median_aqi", y="state", orientation="h", color="median_aqi",
@@ -28,7 +28,7 @@ with c1.container(border=True):
     ui.chart(fig, max(380, 22 * len(sr)))
     st.caption("States with at least 365 scored station-days. Stations whose state could not be "
                "recovered are left out.")
-with c2.container(border=True):
+with ui.card(c2):
     st.subheader("Cities")
     cr = m.city_ranking(df)
     st.dataframe(cr.rename(columns={"city": "City", "state": "State", "median_aqi": "Median AQI",
@@ -55,17 +55,18 @@ one = df[df["station_code"] == pick].sort_values("date")
 one_s = m.scored(one)
 meta = stations.set_index("station_code").loc[pick]
 cols = st.columns(4)
-ui.kpi(cols[0], "Median AQI", f"{one_s['aqi'].median():.0f}" if len(one_s) else "—")
-ui.kpi(cols[1], "Scored days", ui.fmt_int(len(one_s)))
+ui.kpi(cols[0], "Median AQI", f"{one_s['aqi'].median():.0f}" if len(one_s) else "—",
+       tone=ui.aqi_tone(one_s["aqi"].median()) if len(one_s) else "teal")
+ui.kpi(cols[1], "Scored days", ui.fmt_int(len(one_s)), tone="violet")
 ui.kpi(cols[2], "Days Poor or worse",
-       f"{one_s['category'].isin(['Poor', 'Very Poor', 'Severe']).mean():.0%}" if len(one_s) else "—")
+       f"{one_s['category'].isin(['Poor', 'Very Poor', 'Severe']).mean():.0%}" if len(one_s) else "—", tone="rose")
 top = one_s["dominant"].astype(str).value_counts()
-ui.kpi(cols[3], "Usual culprit", POLLUTANT_LABELS.get(top.index[0], "—") if len(top) else "—")
+ui.kpi(cols[3], "Usual culprit", POLLUTANT_LABELS.get(top.index[0], "—") if len(top) else "—", tone="orange")
 if not bool(meta["location_known"]):
     st.caption(f"Location note: {meta['state_source']}. The exact location of this station is not known.")
 
 if len(one_s):
-    with st.container(border=True):
+    with ui.card():
         roll = one_s.set_index("date")["aqi"].rolling("30D", min_periods=10).mean()
         fig = px.scatter(one_s, x="date", y="aqi", color="category", color_discrete_map=CATEGORY_COLORS,
                          category_orders={"category": CATEGORIES}, opacity=0.55,
@@ -74,8 +75,15 @@ if len(one_s):
         fig.add_scatter(x=roll.index, y=roll.values, mode="lines", name="30-day average",
                         line=dict(color="#9AA4B2", width=2))
         ui.chart(fig, 400)
+    with ui.card():
+        yrs = sorted(int(y) for y in one_s["year"].unique())
+        h1, h2 = st.columns([2, 1])
+        h1.markdown("**:material/calendar_month: AQI calendar**: every day, coloured by its category")
+        yr = h2.selectbox("Year", yrs[::-1], key=f"ex_cal_{pick}", label_visibility="collapsed")
+        ui.chart(ui.calendar_fig(one_s, yr), 240)
+        ui.category_legend()
     c1, c2 = st.columns(2)
-    with c1.container(border=True):
+    with ui.card(c1):
         st.markdown("**Through the year**")
         prof = m.monthly_profile(one_s)
         fig = px.bar(prof, x="month_name", y="aqi", labels={"aqi": "Median AQI", "month_name": ""})
@@ -83,7 +91,7 @@ if len(one_s):
         ui.chart(fig, 300)
     with c1:
         pass
-    with c2.container(border=True):
+    with ui.card(c2):
         st.markdown("**Which pollutant sets the AQI**")
         ds = m.dominant_shares(one_s)
         fig = px.pie(ds, names="label", values="share", hole=0.55)

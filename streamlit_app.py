@@ -2,6 +2,8 @@
 
 import streamlit as st
 
+from app.components import inject_style
+
 st.set_page_config(page_title="AQI India", page_icon=":material/air:", layout="wide")
 
 V = "app/views/"
@@ -16,4 +18,5 @@ pages = [
     st.Page(V + "about.py", title="About", icon=":material/info:"),
 ]
 
+inject_style()
 st.navigation(pages, position="top").run()

@@ -57,7 +57,8 @@ and the shape of their year (12 monthly medians); k = 4 is chosen by silhouette 
 
 Overview · Trends · Explore (state → city → station) · Pollutants · Punjab Spotlight ·
 **Forecast & Patterns** (machine learning) · Methodology & data quality · About/FAQ.
-It has light and dark themes (menu ⋮ → Settings) and shared filters for years, state and season.
+It has light and dark themes (menu ⋮ → Settings), shared filters for years, state and season, a clickable
+map that opens any station in a spotlight panel, and a calendar heatmap showing every day's AQI category.
 
 ## Project structure
 
@@ -75,7 +76,7 @@ ml/train_forecast.py      LightGBM + baselines + evaluation
 ml/clusters.py            K-Means station clustering
 data/                     aqi_daily.parquet (25 MB) + quality reports
 models/                   trained model, predictions, clusters, metrics
-tests/                    102 automated tests
+tests/                    105 automated tests
 ```
 
 ## Run it locally
@@ -95,12 +96,12 @@ pip install -r requirements-dev.txt
 python -m pipeline.build_dataset --raw /path/to/raw   # ~2-3 min, writes data/
 python -m ml.train_forecast                           # ~20 s, writes models/
 python -m ml.clusters                                 # writes models/
-pytest                                                # 102 tests
+pytest                                                # 105 tests
 ```
 
 ## Tests
 
-`pytest` runs 102 checks:
+`pytest` runs 105 checks:
 - **AQI formula**: CPCB breakpoints, the 3-pollutant rule, category boundaries
 - **Pipeline**: tested on synthetic stations with known answers (16-hour rule, 8-hour ozone, sensor checks, no filling)
 - **Station fixes**

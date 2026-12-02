@@ -22,7 +22,7 @@ tab_years, tab_months, tab_grid = st.tabs(["Over the years", "Through the year",
 with tab_years:
     yt = m.yearly_trend(df)
     c1, c2 = st.columns([3, 1])
-    with c1.container(border=True):
+    with ui.card(c1):
         fig = go.Figure()
         for _, r in yt[yt["limited_data"]].iterrows():
             fig.add_vrect(x0=r["year"] - 0.5, x1=r["year"] + 0.5, fillcolor="#9AA4B2", opacity=0.15, line_width=0)
@@ -42,16 +42,16 @@ with tab_years:
         fig.update_layout(yaxis_title="Average AQI", xaxis=dict(dtick=1))
         ui.chart(fig, 420)
     with c2:
-        ui.insight("Why two lines?",
+        ui.insight("Why two lines?", tone="violet", icon=":material/help:", body=
                    "The network grew from a handful of stations to over 500, and many new ones are in "
                    "cleaner places. The dashed line mixes *the air changing* with *who is measuring*. "
                    "The solid line follows the **same stations** every year, so only the air changes.")
         if panel is not None and len(panel) >= 2:
             ch = panel["aqi"].iloc[-1] / panel["aqi"].iloc[0] - 1
-            ui.insight("Fixed-station change",
+            ui.insight("Fixed-station change", tone="teal", icon=":material/trending_down:", body=
                        f"{int(panel['year'].iloc[0])}→{int(panel['year'].iloc[-1])}: **{ch:+.0%}** "
                        f"across {n} stations.")
-    with st.container(border=True):
+    with ui.card():
         st.markdown("**Stations reporting each year**")
         fig = px.bar(yt, x="year", y="stations", color="limited_data",
                      color_discrete_map={True: "#9AA4B2", False: ui.ACCENT},
@@ -61,12 +61,12 @@ with tab_years:
 
 with tab_months:
     prof = m.monthly_profile(df)
-    with st.container(border=True):
+    with ui.card():
         fig = px.line(prof, x="month_name", y="aqi", markers=True, labels={"aqi": "Median AQI", "month_name": ""})
         fig.update_traces(line=dict(color=ui.ACCENT, width=3))
         ui.chart(fig, 380)
     s = m.scored(df)
-    with st.container(border=True):
+    with ui.card():
         st.markdown("**Spread of daily AQI by season**")
         order = [x for x in m.SEASON_ORDER if x in s["season"].astype(str).unique()]
         sample = s.sample(min(len(s), 60000), random_state=1)
@@ -79,7 +79,7 @@ with tab_months:
 
 with tab_grid:
     mat = m.year_month_matrix(df)
-    with st.container(border=True):
+    with ui.card():
         fig = px.imshow(mat, labels=dict(x="Month", y="Year", color="Median AQI"),
                         x=[m.MONTH_NAMES[i - 1] for i in mat.columns], y=mat.index.astype(str),
                         color_continuous_scale=["#2E8B57", "#8DBF3F", "#E5B92E", "#EE8A2A", "#D3362D", "#8E1B1B"],

@@ -73,3 +73,34 @@ def test_try_it_uses_real_readings_and_matches_saved_test_forecast():
     saved = preds[(preds["station_code"] == "PB03") & (preds["date"] == pd.Timestamp("2024-11-04"))]
     assert int(at.metric[0].value) == round(float(saved["forecast"].iloc[0]))
     assert any("Actual AQI on 04 Nov" in m.value for m in at.markdown)
+
+
+def test_overview_station_spotlight_and_calendar():
+    at = run("overview")
+    at.selectbox(key="ov_station").set_value("PB03").run()
+    assert not at.exception
+    labels = [x.label for x in at.metric]
+    assert "Worst month" in labels and "Usual culprit" in labels
+    at.select_slider(key="ov_cal_PB03").set_value(2020).run()
+    assert not at.exception
+
+
+def test_explore_calendar_year_switch():
+    at = run("explore")
+    key = [s.key for s in at.selectbox if s.key and s.key.startswith("ex_cal_")][0]
+    years = at.selectbox(key=key).options
+    at.selectbox(key=key).set_value(years[-1]).run()
+    assert not at.exception
+
+
+def test_calendar_places_days_correctly():
+    import numpy as np
+    import pandas as pd
+    from app.components import calendar_fig
+    one = pd.DataFrame({"date": pd.to_datetime(["2024-01-01", "2024-01-07", "2024-12-31"]),
+                        "aqi": [40.0, 450.0, 150.0]})
+    z = np.array(calendar_fig(one, 2024).data[0].z, dtype=float)
+    assert z[0, 0] == 0          # Mon 1 Jan 2024 -> Good (index 0), week 0
+    assert z[6, 0] == 5          # Sun 7 Jan -> Severe (index 5), same week
+    assert z[1, -1] == 2         # Tue 31 Dec -> Moderate, last week
+    assert (~np.isnan(z)).sum() == 3  # only the 3 days with data are coloured

@@ -9,7 +9,7 @@ ui.page_header("About", "AQI categories & FAQ", "What the numbers mean, and how 
 st.subheader("AQI categories (CPCB)")
 cols = st.columns(6)
 for col, cat, rng in zip(cols, CATEGORIES, CATEGORY_RANGES):
-    with col.container(border=True):
+    with ui.card(col):
         st.markdown(f"**{cat}**")
         ui.aqi_badge({"Good": 25, "Satisfactory": 75, "Moderate": 150, "Poor": 250,
                       "Very Poor": 350, "Severe": 450}[cat])

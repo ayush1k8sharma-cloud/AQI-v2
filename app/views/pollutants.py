@@ -18,7 +18,7 @@ if m.scored(df).empty:
     st.stop()
 
 c1, c2 = st.columns(2)
-with c1.container(border=True):
+with ui.card(c1):
     st.subheader("Worst pollutant, by season")
     t = m.dominant_by_season(df)
     long = t.reset_index().melt(id_vars="season", var_name="pollutant", value_name="share")
@@ -29,7 +29,7 @@ with c1.container(border=True):
     ui.chart(fig, 400)
     st.caption("PM2.5 (smoke, combustion) tends to win in winter; PM10 (dust) in the dry summer.")
 
-with c2.container(border=True):
+with ui.card(c2):
     st.subheader("Days above the national limit")
     ex = m.exceedance(df)
     fig = px.bar(ex, x="share_above", y="pollutant", orientation="h",
@@ -43,7 +43,7 @@ with c2.container(border=True):
     st.caption("Limits: PM2.5 60, PM10 100, NO₂ 80, SO₂ 80, ozone 100 (8-h), NH₃ 400 µg/m³; CO 2 mg/m³ (8-h).")
 
 c1, c2 = st.columns(2)
-with c1.container(border=True):
+with ui.card(c1):
     st.subheader("Levels through the year")
     pick = st.selectbox("Pollutant", POLLUTANTS, format_func=POLLUTANT_LABELS.get, key="pol_pick")
     prof = df.groupby("month")[pick].median().reindex(range(1, 13)).reset_index()
@@ -54,7 +54,7 @@ with c1.container(border=True):
     fig.add_hline(y=m.NAAQS[pick], line_dash="dot", annotation_text="NAAQS limit", line_color="#D3362D")
     ui.chart(fig, 360)
 
-with c2.container(border=True):
+with ui.card(c2):
     st.subheader("How pollutants move together")
     sample = df[POLLUTANTS].dropna(how="all").sample(min(len(df), 100000), random_state=2)
     corr = sample.corr(method="spearman", min_periods=500)

@@ -37,7 +37,7 @@ def real_aqi_on(code: str, day: dt.date) -> float | None:
 # ============================================================== forecast
 with tab_f:
     c1, c2 = st.columns([1, 2])
-    with c1.container(border=True):
+    with ui.card(c1):
         st.subheader("Try it")
         st.caption("Enter today's readings for a station and get tomorrow's forecast.")
         typical = data.station_typical()
@@ -103,7 +103,7 @@ with tab_f:
         hi = min(500, pred + meta["prediction_interval_80"]["high"])
         tomorrow = today + dt.timedelta(days=1)
         actual = real_aqi_on(code, tomorrow)
-        with st.container(border=True):
+        with st.container(key=f"kpi-{ui.aqi_tone(pred)}-forecast"):
             st.caption(f"Forecast for {tomorrow:%d %b %Y}")
             st.metric("Tomorrow's AQI", f"{pred:.0f}", f"{pred - aqi_today:+.0f} vs today", delta_color="inverse")
             ui.aqi_badge(pred)
@@ -118,7 +118,7 @@ with tab_f:
             else:
                 st.caption("Values the form doesn't ask for use the station's typical level for this month.")
 
-    with c2.container(border=True):
+    with ui.card(c2):
         st.subheader("Predicted vs actual, 2024")
         st.caption("2024 is the test year: the model never saw it while being trained or tuned.")
         preds = data.forecast_predictions()
@@ -143,19 +143,19 @@ with tab_f:
     gain_p = 1 - sc["model"]["mae"] / sc["persistence"]["mae"]
     gain_c = 1 - sc["model"]["mae"] / sc["climatology"]["mae"]
     ui.kpi(cols[0], "Model error", f"±{sc['model']['mae']:.1f}", "mean absolute error in AQI points",
-           help="On average the forecast is this many AQI points away from the real value.")
+           help="On average the forecast is this many AQI points away from the real value.", tone="teal")
     ui.kpi(cols[1], "Baseline: tomorrow = today", f"±{sc['persistence']['mae']:.1f}",
-           f"model is {gain_p:.0%} better")
+           f"model is {gain_p:.0%} better", tone="violet")
     ui.kpi(cols[2], "Baseline: monthly average", f"±{sc['climatology']['mae']:.1f}",
-           f"model is {gain_c:.0%} better")
+           f"model is {gain_c:.0%} better", tone="blue")
     ui.kpi(cols[3], "Right category", f"{sc['model']['category_accuracy']:.0%}",
-           f"within one category: {sc['model']['within_one_category']:.0%}")
+           f"within one category: {sc['model']['within_one_category']:.0%}", tone="green")
     st.info("**Honest result.** Air quality changes slowly, so *tomorrow = today* is already a strong "
             f"forecast. The model beats it by {gain_p:.0%}. Bigger gains would need weather forecasts "
             "(wind, rain, temperature inversions), which this dataset does not include.", icon=":material/lightbulb:")
 
     c1, c2, c3 = st.columns([1.2, 1, 1])
-    with c1.container(border=True):
+    with ui.card(c1):
         st.markdown("**What the model relies on**")
         imp = data.feature_importance().head(10).copy()
         imp["label"] = imp["feature"].map(FEATURE_LABELS)
@@ -164,7 +164,7 @@ with tab_f:
         fig.update_traces(marker_color=ui.ACCENT)
         fig.update_layout(yaxis=dict(autorange="reversed"), xaxis=dict(tickformat=".0%"))
         ui.chart(fig, 360)
-    with c2.container(border=True):
+    with ui.card(c2):
         st.markdown("**Category confusion matrix (2024)**")
         cm = np.array(meta["confusion_matrix"]["matrix"], dtype=float)
         rows = cm.sum(axis=1, keepdims=True)
@@ -174,7 +174,7 @@ with tab_f:
                         color_continuous_scale="Teal", labels=dict(x="Predicted", y="Actual", color="Share"))
         fig.update_layout(coloraxis_showscale=False)
         ui.chart(fig, 360)
-    with c3.container(border=True):
+    with ui.card(c3):
         st.markdown("**How it was tested**")
         fig = go.Figure()
         for name, x0, x1, col in [("Train 2009–2022", 2009, 2023, ui.ACCENT), ("Tune 2023", 2023, 2024, "#8FC3CB"),
@@ -204,7 +204,7 @@ with tab_c:
                f"stations · k = {cm_meta['chosen_k']} chosen by silhouette score "
                f"({cm_meta['k_scores'][str(cm_meta['chosen_k'])]['silhouette']:.2f}).")
     c1, c2 = st.columns([3, 2])
-    with c1.container(border=True):
+    with ui.card(c1):
         st.subheader("Pollution personalities")
         mp = cl.dropna(subset=["latitude"])
         fig = px.scatter_map(mp, lat="latitude", lon="longitude", color="cluster_name",
@@ -216,7 +216,7 @@ with tab_c:
         fig.update_traces(marker=dict(size=9))
         fig.update_layout(legend=dict(orientation="h", yanchor="top", y=-0.02, x=0))
         ui.chart(fig, 520)
-    with c2.container(border=True):
+    with ui.card(c2):
         st.subheader("Typical year of each group")
         long = cp.melt(id_vars=["cluster", "cluster_name"], var_name="month", value_name="aqi")
         long["month"] = long["month"].astype(int)
@@ -231,7 +231,9 @@ with tab_c:
         members = cl[cl["cluster"] == cid]
         top = members["state"].value_counts().head(3)
         with col:
-            ui.insight(name, f"**{len(members)} stations** · mostly {', '.join(top.index)}")
+            ui.insight(name, f"**{len(members)} stations** · mostly {', '.join(top.index)}",
+                       tone=["green", "teal", "orange", "rose", "violet", "blue", "amber"][cid % 7],
+                       icon=":material/hub:")
     with st.expander("How was k chosen?"):
         ks = pd.DataFrame(cm_meta["k_scores"]).T.reset_index().rename(columns={"index": "k"})
         fig = px.line(ks, x="k", y="silhouette", markers=True, labels={"silhouette": "Silhouette score"})

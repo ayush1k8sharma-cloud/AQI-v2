@@ -33,7 +33,7 @@ with t1:
     st.dataframe(bp, width="stretch")
     st.caption("Concentration at each AQI breakpoint. The 500 column is where the Severe band ends; "
                "anything higher is shown as 500.")
-    ui.insight("What changed from version 1",
+    ui.insight("What changed from version 1", tone="violet", icon=":material/compare_arrows:", body=
                "Version 1 filled every missing PM2.5 value with one national median (about 14.5% of all "
                "rows), used the US EPA formula with Indian category names, and averaged all stations "
                "together even as the network grew. Version 2 drops unmeasured days, uses the full "
@@ -41,13 +41,13 @@ with t1:
 
 with t2:
     cols = st.columns(4)
-    ui.kpi(cols[0], "Raw readings", ui.fmt_int(q["raw_readings"]), "15-minute records")
-    ui.kpi(cols[1], "Pollutant values checked", ui.fmt_int(q["values_before_checks"]))
+    ui.kpi(cols[0], "Raw readings", ui.fmt_int(q["raw_readings"]), "15-minute records", tone="teal")
+    ui.kpi(cols[1], "Pollutant values checked", ui.fmt_int(q["values_before_checks"]), tone="violet")
     removed = q["values_before_checks"] - q["values_after_checks"]
     ui.kpi(cols[2], "Removed by sensor checks", ui.fmt_int(removed),
-           f"{removed / q['values_before_checks']:.1%} of values")
+           f"{removed / q['values_before_checks']:.1%} of values", tone="rose")
     ui.kpi(cols[3], "Station-days scored", ui.fmt_int(q["station_days_with_aqi"]),
-           f"of {ui.fmt_int(q['station_days_with_any_pollutant'])} with any data")
+           f"of {ui.fmt_int(q['station_days_with_any_pollutant'])} with any data", tone="green")
     checks = pd.DataFrame({
         "Check": ["Negative values, or zero PM2.5 / PM10 / CO", "Stuck sensor: same value for 8+ hours",
                   "PM2.5 more than 5 µg/m³ above PM10 (impossible)", "At the logger ceiling (≥999 µg/m³, CO ≥50)"],
@@ -55,13 +55,13 @@ with t2:
                            q["removed_pm25_above_pm10"], q["removed_ceiling"]],
     })
     c1, c2 = st.columns([1, 1.3])
-    with c1.container(border=True):
+    with ui.card(c1):
         st.markdown("**Sensor checks (on 15-minute readings)**")
         st.dataframe(checks, hide_index=True, width="stretch",
                      column_config={"Values removed": st.column_config.NumberColumn(format="localized")})
         st.caption(f"{q['files']} station files processed, {q['files_with_errors']} failed. Any failure "
                    "is logged with the file name and reason.")
-    with c2.container(border=True):
+    with ui.card(c2):
         st.markdown("**Stations reporting each year**")
         cov = m.coverage_by_year(data.daily())
         fig = px.bar(cov, x="year", y="stations", color="limited_data",
