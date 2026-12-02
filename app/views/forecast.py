@@ -30,7 +30,8 @@ with tab_f:
         typical = data.station_typical()
         opts = stations[stations["station_code"].isin(typical.index)].sort_values(["state", "city"])
         labels = {r.station_code: f"{r.city}, {r.state} ({r.station_code})" for r in opts.itertuples()}
-        default = list(labels).index("PB02") if "PB02" in labels else 0
+        pref = opts[(opts["state"] == "Punjab") & (opts["city"] == "Amritsar")]["station_code"]
+        default = list(labels).index(pref.iloc[0]) if len(pref) else 0
         code = st.selectbox("Station", list(labels), index=default, format_func=labels.get, key="fc_station")
         today = st.date_input("Today's date", dt.date(2024, 11, 10), key="fc_date")
         prof = data.station_profile()
@@ -102,7 +103,7 @@ with tab_f:
         imp = data.feature_importance().head(10).copy()
         imp["label"] = imp["feature"].map(FEATURE_LABELS)
         fig = px.bar(imp, x="share", y="label", orientation="h",
-                     labels={"share": "Share of total importance (gain)", "label": ""})
+                     labels={"share": "Share of importance", "label": ""})
         fig.update_traces(marker_color=ui.ACCENT)
         fig.update_layout(yaxis=dict(autorange="reversed"), xaxis=dict(tickformat=".0%"))
         ui.chart(fig, 360)
@@ -156,7 +157,8 @@ with tab_c:
                                          "longitude": False, "cluster_name": False},
                              labels={"cluster_name": ""})
         fig.update_traces(marker=dict(size=9))
-        ui.chart(fig, 500)
+        fig.update_layout(legend=dict(orientation="h", yanchor="top", y=-0.02, x=0))
+        ui.chart(fig, 520)
     with c2.container(border=True):
         st.subheader("Typical year of each group")
         long = cp.melt(id_vars=["cluster", "cluster_name"], var_name="month", value_name="aqi")

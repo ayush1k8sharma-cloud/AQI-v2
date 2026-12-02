@@ -5,8 +5,8 @@ AP03,0,Guntur,Andhra Pradesh,16.309285,80.444941,Clean and steady,72.7
 AP05,0,Visakhapatnam,Andhra Pradesh,17.710089,83.313889,Clean and steady,109.5
 AP06,2,Vegeswarapuram,Andhra Pradesh,17.115589,81.670742,Sharp winter peak,155.2
 AP07,2,Kesavarao Peta,Andhra Pradesh,18.299083,83.884387,Sharp winter peak,150.7
-AP08,1,UPPCB,Andhra Pradesh,15.933633,79.427763,"Moderate, winter rise",95.0
-AP09,1,APPCB,Andhra Pradesh,13.205041,79.099694,"Moderate, winter rise",77.1
+AP08,1,Unknown city (UPPCB network),Andhra Pradesh,15.933633,79.427763,"Moderate, winter rise",95.0
+AP09,1,Unknown city (APPCB network),Andhra Pradesh,13.205041,79.099694,"Moderate, winter rise",77.1
 AP10,2,Vijayawada,Andhra Pradesh,16.517339,80.629086,Sharp winter peak,118.7
 AP11,0,Vijayawada,Andhra Pradesh,16.508254,80.639119,Clean and steady,66.0
 AP12,1,Cuddapah,Andhra Pradesh,14.477234,78.826904,"Moderate, winter rise",62.0
@@ -20,7 +20,7 @@ AS07,2,Nagaon,Assam,26.349374,92.68446,Sharp winter peak,115.4
 BR01,0,Manpur,Bihar,24.8052378,85.0287384,Clean and steady,79.8
 BR02,3,Amarpur,Bihar,25.03967,86.90247,"High all year, worst in winter",116.3
 BR03,2,Muzaffarpur,Bihar,26.122593,85.390553,Sharp winter peak,194.2
-BR04,2,BSPCB,Bihar,24.787316,84.987859,Sharp winter peak,153.8
+BR04,2,Unknown city (BSPCB network),Bihar,24.787316,84.987859,Sharp winter peak,153.8
 BR05,2,Muradpur,Bihar,25.54117,85.0235,Sharp winter peak,188.4
 BR06,2,Patna,Bihar,25.619892,85.097018,Sharp winter peak,175.3
 BR07,2,Patna,Bihar,25.619273,85.10641,Sharp winter peak,185.1
@@ -91,9 +91,9 @@ GJ01,3,Shrinathgadh,Gujarat,21.862938,70.909236,"High all year, worst in winter"
 GJ02,3,Ankleshwar,Gujarat,21.613904,73.047958,"High all year, worst in winter",118.2
 GJ03,1,Ahmedabad,Gujarat,22.975292,72.643021,"Moderate, winter rise",114.2
 GJ04,2,Jamnagar,Gujarat,22.413438,70.055821,Sharp winter peak,131.9
-GJ05,1,AHMEDABAD,Gujarat,22.98452765,72.52806303,"Moderate, winter rise",128.1
+GJ05,1,Ahmedabad,Gujarat,22.98452765,72.52806303,"Moderate, winter rise",128.1
 GJ06,3,Anand,Gujarat,22.559118,72.961052,"High all year, worst in winter",81.2
-GJ07,3,MPPCB,Gujarat,23.075123,69.603,"High all year, worst in winter",111.5
+GJ07,3,Unknown city (MPPCB network),Gujarat,23.075123,69.603,"High all year, worst in winter",111.5
 GJ08,1,Ahmedabad,Gujarat,23.012369,72.561743,"Moderate, winter rise",126.4
 GJ09,1,Ahmedabad,Gujarat,23.072659,72.610542,"Moderate, winter rise",105.1
 GJ10,1,Pratapnagar,Gujarat,23.021813,72.6220922,"Moderate, winter rise",102.3
@@ -115,10 +115,10 @@ HR07,3,Faridabad,Haryana,28.480808,77.304862,"High all year, worst in winter",21
 HR08,1,Gurugram,Haryana,28.488447,77.091247,"Moderate, winter rise",109.0
 HR09,3,Gurugram,Haryana,28.395105,77.065276,"High all year, worst in winter",189.6
 HR10,3,Faridabad,Haryana,28.377372,77.309472,"High all year, worst in winter",210.3
-HR11,3,HSPCB,Haryana,28.351136,77.064459,"High all year, worst in winter",191.5
+HR11,3,Unknown city (HSPCB network),Haryana,28.351136,77.064459,"High all year, worst in winter",191.5
 HR12,2,Bata,Haryana,28.054995,77.416746,Sharp winter peak,142.2
 HR13,1,Sonipat,Haryana,28.9262837,77.05630078,"Moderate, winter rise",93.1
-HR14,1,CECB,Haryana,28.925459,77.056589,"Moderate, winter rise",84.6
+HR14,1,Unknown city (CECB network),Haryana,28.925459,77.056589,"Moderate, winter rise",84.6
 JH01,0,Jamshedpur,Jharkhand,22.806013,86.193541,Clean and steady,135.9
 KA01,1,Hubballi,Karnataka,15.33663,75.125215,"Moderate, winter rise",78.9
 KA02,1,Bengaluru South City Corporation,Karnataka,12.9151772,77.6102821,"Moderate, winter rise",70.3
@@ -140,33 +140,33 @@ KA17,1,Shivanadna Nagar,Karnataka,15.059956,76.173726,"Moderate, winter rise",69
 KA18,1,Nagaramaduvu,Karnataka,15.019631,75.637882,"Moderate, winter rise",54.9
 KA19,1,Shivaji Nagar,Karnataka,14.725686,75.317298,"Moderate, winter rise",61.5
 KA20,0,Mangalore,Karnataka,12.877853,74.850246,Clean and steady,65.7
-KA21,1,KSPCB,Karnataka,14.345102,75.907225,"Moderate, winter rise",54.0
+KA21,1,Unknown city (KSPCB network),Karnataka,14.345102,75.907225,"Moderate, winter rise",54.0
 KA22,0,Bangalore,Karnataka,12.919067,77.494008,Clean and steady,86.8
 KA23,0,Basaveswaranagar,Karnataka,14.586388,76.665051,Clean and steady,57.5
 KA24,1,Hubballi,Karnataka,15.3579,75.138707,"Moderate, winter rise",71.2
 KA25,1,Bangalore,Karnataka,12.96557,77.60625,"Moderate, winter rise",87.4
 KA26,0,Thimmalapura,Karnataka,13.674438,77.286125,Clean and steady,98.6
 KA27,1,Hubballi,Karnataka,15.351737,75.142783,"Moderate, winter rise",115.5
-KA28,2,RSPCB,Karnataka,16.348351,74.394655,Sharp winter peak,113.5
+KA28,2,Unknown city (RSPCB network),Karnataka,16.348351,74.394655,Sharp winter peak,113.5
 KL01,3,Thrissur,Kerala,10.524873,76.189119,"High all year, worst in winter",217.1
 KL02,0,Irinjalakuda,Kerala,10.3470707,76.2160173,Clean and steady,109.8
 KL03,0,Kochi,Kerala,9.9651009,76.31873137,Clean and steady,87.0
 KL04,0,Kozhikode,Kerala,11.248138,75.7846487,Clean and steady,57.8
 KL05,0,Ernakulam,Kerala,9.9859094,76.28347215,Clean and steady,68.9
-KL06,3,IMD,Kerala,8.552819,76.939413,"High all year, worst in winter",174.8
+KL06,3,Unknown city (IMD network),Kerala,8.552819,76.939413,"High all year, worst in winter",174.8
 KL07,0,Thiruvananthapuram,Kerala,8.505766,76.94749,Clean and steady,58.8
 KL08,0,Eloor,Kerala,10.06886825,76.30621343,Clean and steady,62.8
-KL09,2,WBPCB,Kerala,10.525123,76.042371,Sharp winter peak,103.4
+KL09,2,Unknown city (WBPCB network),Kerala,10.525123,76.042371,Sharp winter peak,103.4
 KL10,0,Kannur,Kerala,11.8679682,75.3707521,Clean and steady,64.5
 KL11,0,Thiruvananthapuram,Kerala,8.559286,76.8841507,Clean and steady,61.5
 KL12,0,Kollam,Kerala,8.8872399,76.5908768,Clean and steady,80.0
 KL13,0,Thrissur,Kerala,10.5445159,76.22120726,Clean and steady,69.5
 KL14,2,Ernakulam,Kerala,9.991205,76.288438,Sharp winter peak,176.2
-KL15,2,BSPCB,Kerala,11.822652,76.089849,Sharp winter peak,162.8
-KL16,2,BSPCB,Kerala,11.822652,76.089849,Sharp winter peak,180.4
+KL15,2,Unknown city (BSPCB network),Kerala,11.822652,76.089849,Sharp winter peak,162.8
+KL16,2,Unknown city (BSPCB network),Kerala,11.822652,76.089849,Sharp winter peak,180.4
 KL17,1,Ayur Bethaniya Herbal Gardan Rd,Kerala,10.626511,76.207297,"Moderate, winter rise",114.9
-KL19,1,KSPCB,Kerala,9.072102,76.733439,"Moderate, winter rise",88.6
-KL20,3,CECB,Kerala,8.306407,77.082213,"High all year, worst in winter",65.0
+KL19,1,Unknown city (KSPCB network),Kerala,9.072102,76.733439,"Moderate, winter rise",88.6
+KL20,3,Unknown city (CECB network),Kerala,8.306407,77.082213,"High all year, worst in winter",65.0
 KL21,0,Nellikampoil,Kerala,12.049148,75.665408,Clean and steady,68.3
 KL22,1,Konnakkuzhi Jn,Kerala,10.300725,76.421662,"Moderate, winter rise",133.4
 MH01,0,Wadgaon Kolhati,Maharashtra,19.838964,75.246586,Clean and steady,89.2
@@ -175,12 +175,12 @@ MH03,1,Solapur,Maharashtra,17.670351,75.9142,"Moderate, winter rise",101.2
 MH04,1,Nagpur,Maharashtra,21.154924,79.078932,"Moderate, winter rise",104.0
 MH05,1,Nashik,Maharashtra,20.00601,73.781441,"Moderate, winter rise",85.0
 MH06,1,Mumbai,Maharashtra,19.2267228,72.8619328,"Moderate, winter rise",105.0
-MH07,0,PUNE,Maharashtra,18.762433,73.815469,Clean and steady,101.7
+MH07,0,Pune,Maharashtra,18.762433,73.815469,Clean and steady,101.7
 MH08,1,Alandi,Maharashtra,18.6772446,73.8981129,"Moderate, winter rise",100.9
 MH10,3,Pimpri-Chinchwad,Maharashtra,18.6639272,73.7676499,"High all year, worst in winter",92.6
 MH11,0,Pune,Maharashtra,18.5295572,73.84914055,Clean and steady,136.9
 MH12,1,Mumbai,Maharashtra,19.043878,72.893456,"Moderate, winter rise",109.4
-MH14,1,MPCB,Maharashtra,19.975926,79.236644,"Moderate, winter rise",98.8
+MH14,1,Unknown city (MPCB network),Maharashtra,19.975926,79.236644,"Moderate, winter rise",98.8
 MH16,1,Pimpri-Chinchwad,Maharashtra,18.6210093,73.8501298,"Moderate, winter rise",93.2
 MH17,1,Mumbai,Maharashtra,19.054979,72.84022,"Moderate, winter rise",97.1
 MH19,3,Mira-Bhayandar,Maharashtra,19.311501,72.858885,"High all year, worst in winter",151.9
@@ -270,14 +270,14 @@ OR01,0,Talcher,Odisha,20.94927,85.23354,Clean and steady,130.9
 OR02,2,Ghusuria,Odisha,21.755257,86.775116,Sharp winter peak,154.3
 OR03,0,Kapileswarpur,Odisha,19.794651,85.641075,Clean and steady,67.7
 OR04,2,Gandakipur,Odisha,20.287431,86.559177,Sharp winter peak,145.3
-OR05,1,OSPCB,Odisha,21.513483,85.664323,"Moderate, winter rise",102.3
+OR05,1,Unknown city (OSPCB network),Odisha,21.513483,85.664323,"Moderate, winter rise",102.3
 OR06,2,Raghunathpali,Odisha,21.824072,84.154534,Sharp winter peak,133.5
 OR07,1,Omc Plot,Odisha,21.854126,85.11209,"Moderate, winter rise",111.6
 OR08,2,Bhubaneswar,Odisha,20.242471,85.832328,Sharp winter peak,124.0
 OR09,2,Cuttack,Odisha,20.479585,85.821934,Sharp winter peak,114.5
-OR10,2,OSPCB,Odisha,20.347925,85.841137,Sharp winter peak,116.0
+OR10,2,Unknown city (OSPCB network),Odisha,20.347925,85.841137,Sharp winter peak,116.0
 PB01,3,Phagwara,Punjab,31.230175,75.762694,"High all year, worst in winter",108.2
-PB02,3,PPCB,Punjab,30.85077,75.706631,"High all year, worst in winter",111.8
+PB02,3,Unknown city (PPCB network),Punjab,30.85077,75.706631,"High all year, worst in winter",111.8
 PB03,3,Amritsar,Punjab,31.622369,74.87966,"High all year, worst in winter",111.7
 PB04,3,Ludhiana,Punjab,30.889971,75.915196,"High all year, worst in winter",161.4
 PB05,3,Kalal Majra,Punjab,30.742172,76.202811,"High all year, worst in winter",96.1
@@ -299,7 +299,7 @@ RJ14,3,Nagar Fort,Rajasthan,25.90267,75.827373,"High all year, worst in winter",
 RJ15,3,Kota,Rajasthan,25.157328,75.853084,"High all year, worst in winter",144.9
 RJ16,1,Rati Mahuri,Rajasthan,23.204794,74.402447,"Moderate, winter rise",112.4
 RJ17,3,Indrapura,Rajasthan,28.190171,75.389875,"High all year, worst in winter",149.6
-RJ18,0,RSPCB,Rajasthan,25.038876,73.879661,Clean and steady,90.9
+RJ18,0,Unknown city (RSPCB network),Rajasthan,25.038876,73.879661,Clean and steady,90.9
 RJ19,1,Ganganagar,Rajasthan,29.902565,73.86661,"Moderate, winter rise",211.4
 RJ20,1,Jhalamand,Rajasthan,26.259728,74.270355,"Moderate, winter rise",117.2
 RJ21,3,Harjan Pura,Rajasthan,27.635847,75.728043,"High all year, worst in winter",143.2
@@ -336,7 +336,7 @@ TN05,0,Chennai,Tamil Nadu,13.07,80.212517,Clean and steady,61.5
 TN06,0,Chennai,Tamil Nadu,12.952886,80.216424,Clean and steady,67.1
 TN07,0,Chennai,Tamil Nadu,13.093387,80.287647,Clean and steady,67.8
 TN08,0,Chennai,Tamil Nadu,13.141707,80.248718,Clean and steady,65.5
-TN09,0,TNPCB,Tamil Nadu,12.9579101,79.1448999,Clean and steady,56.2
+TN09,0,Unknown city (TNPCB network),Tamil Nadu,12.9579101,79.1448999,Clean and steady,56.2
 TN10,0,Cuddalore,Tamil Nadu,11.747868,79.745218,Clean and steady,38.2
 TN11,0,Chennai,Tamil Nadu,13.125578,80.272885,Clean and steady,86.8
 TN12,0,Coimbatore,Tamil Nadu,10.966116,76.96363,Clean and steady,64.8
@@ -350,7 +350,7 @@ TN27,0,Salem,Tamil Nadu,11.662773,78.169876,Clean and steady,74.2
 TN29,0,Chennai,Tamil Nadu,13.029004,80.205609,Clean and steady,42.7
 TN32,3,Housing Unit,Tamil Nadu,11.507146,77.22099,"High all year, worst in winter",193.4
 TN33,1,Old Batlagundu,Tamil Nadu,10.153448,77.740932,"Moderate, winter rise",104.8
-TN34,2,OSPCB,Tamil Nadu,12.95219,80.141168,Sharp winter peak,116.5
+TN34,2,Unknown city (OSPCB network),Tamil Nadu,12.95219,80.141168,Sharp winter peak,116.5
 UN001,0,Unknown city,Unassigned,,,Clean and steady,97.2
 UN01,0,Unknown city (conflicting records),Unassigned,,,Clean and steady,63.6
 UN02,1,Unknown city (conflicting records),Unassigned,,,"Moderate, winter rise",118.5
@@ -465,15 +465,15 @@ UP17,3,Lucknow,Uttar Pradesh,26.853881,81.001787,"High all year, worst in winter
 UP18,3,Meerut,Uttar Pradesh,29.053559,77.711551,"High all year, worst in winter",186.8
 UP19,3,Meerut,Uttar Pradesh,28.981529,77.717985,"High all year, worst in winter",177.5
 UP20,3,Lucknow,Uttar Pradesh,26.848711,80.974461,"High all year, worst in winter",103.2
-UP21,1,UPPCB,Uttar Pradesh,24.225992,83.005798,"Moderate, winter rise",91.2
+UP21,1,Unknown city (UPPCB network),Uttar Pradesh,24.225992,83.005798,"Moderate, winter rise",91.2
 UP22,1,Agra,Uttar Pradesh,27.189062,78.010888,"Moderate, winter rise",89.0
 UP23,1,Varanasi,Uttar Pradesh,25.266872,82.993827,"Moderate, winter rise",58.5
 UP24,1,Varanasi,Uttar Pradesh,25.30395,82.990059,"Moderate, winter rise",84.5
 UP25,3,Gorakhpur,Uttar Pradesh,26.730453,83.434726,"High all year, worst in winter",91.4
-UP26,1,UPPCB,Uttar Pradesh,26.506522,80.251938,"Moderate, winter rise",106.8
+UP26,1,Unknown city (UPPCB network),Uttar Pradesh,26.506522,80.251938,"Moderate, winter rise",106.8
 UP27,3,Nagla Bhau,Uttar Pradesh,27.096763,78.341763,"High all year, worst in winter",81.0
 UP28,3,Garhi Rohta,Uttar Pradesh,27.088448,78.014354,"High all year, worst in winter",67.0
-UP29,1,UPPCB,Uttar Pradesh,26.777242,82.136131,"Moderate, winter rise",94.2
+UP29,1,Unknown city (UPPCB network),Uttar Pradesh,26.777242,82.136131,"Moderate, winter rise",94.2
 UP30,1,Kanpur,Uttar Pradesh,26.426415,80.330516,"Moderate, winter rise",106.2
 UP31,1,Agra,Uttar Pradesh,27.174515,78.026978,"Moderate, winter rise",89.2
 UP32,2,Basti,Uttar Pradesh,26.796713,82.741601,Sharp winter peak,164.8
@@ -497,4 +497,4 @@ WB10,2,Kolkata,West Bengal,22.507222,88.345494,Sharp winter peak,89.5
 WB11,2,Kolkata,West Bengal,22.59126,88.390964,Sharp winter peak,104.1
 WB12,2,Kolkata,West Bengal,22.531585,88.365829,Sharp winter peak,118.0
 WB13,0,Kandi,West Bengal,23.955026,88.043863,Clean and steady,63.2
-WB14,1,MPCB,West Bengal,24.078236,88.284915,"Moderate, winter rise",104.8
+WB14,1,Unknown city (MPCB network),West Bengal,24.078236,88.284915,"Moderate, winter rise",104.8

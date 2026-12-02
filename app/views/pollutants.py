@@ -37,7 +37,8 @@ with c2.container(border=True):
                  hover_data={"limit": True, "days_measured": True},
                  labels={"share_above": "Share of measured days above the NAAQS limit", "pollutant": ""})
     fig.update_traces(marker_color=ui.ACCENT, textposition="outside", cliponaxis=False)
-    fig.update_layout(xaxis=dict(tickformat=".0%"), yaxis=dict(autorange="reversed"))
+    fig.update_layout(xaxis=dict(tickformat=".0%", range=[0, max(ex["share_above"].max() * 1.2, 0.05)]),
+                  yaxis=dict(autorange="reversed"))
     ui.chart(fig, 400)
     st.caption("Limits: PM2.5 60, PM10 100, NO₂ 80, SO₂ 80, ozone 100 (8-h), NH₃ 400 µg/m³; CO 2 mg/m³ (8-h).")
 

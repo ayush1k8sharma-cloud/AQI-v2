@@ -88,6 +88,8 @@ with t3:
             "shared one fake coordinate in central India, so they are **left off the maps**.\n"
             "- **Conflicting records**: 6 station codes (UN01–UN06) appear twice with different details. "
             "We can't tell which is right, so they stay *Unassigned*.\n\n"
+            "- **Board names inside real states**: some stations in a known state also use a board name "
+            "as their city (PB02 = 'PPCB'). Their state and location are kept; the city is marked unknown.\n\n"
             "Stations without a known city are never ranked as cities. That is why 'PCBA' no longer "
             "shows up as India's most polluted city.")
     st.dataframe(data.stations(), hide_index=True, width="stretch")

@@ -5,7 +5,7 @@ An interactive dashboard and machine-learning study of India's air quality, buil
 
 *B.Tech Computer Science & Engineering (AI/ML) project, DAVIET Jalandhar, by Ayush Sharma.*
 
-**Live app:** _add your Streamlit Cloud URL here after deploying_
+**Live app:** https://airindia.streamlit.app
 
 ---
 
@@ -19,7 +19,7 @@ Version 1 had a few problems. They changed what the dashboard concluded, so v2 r
 | US EPA AQI formula, labelled with Indian category names | **Official CPCB AQI**: 7 pollutant sub-indices, the worst one wins, capped at 500 |
 | PM2.5 only | PM2.5, PM10, NO₂, SO₂, CO, O₃ and NH₃ (CO and O₃ as 8-hour maxima) |
 | "Air got cleaner every year" was mostly cleaner new stations joining | Trends also shown on a **fixed set of stations** reporting every year |
-| 106 stations under "Unknown" state; "PCBA" ranked as the most polluted city | States recovered from city names and pollution-board names; unknown places never ranked |
+| 106 stations under "Unknown" state; pollution-board names ("PCBA", "PPCB") ranked as cities | States recovered from city names and pollution-board names; board names are never ranked as cities |
 | Hard-coded numbers and insight text | Every number is calculated from the filtered data |
 | No sensor checks | Negative, stuck, ceiling and impossible (PM2.5 > PM10) readings removed and counted |
 | 2 GB of raw CSVs in the repo | Only the 25 MB processed file is committed |
@@ -75,7 +75,7 @@ ml/train_forecast.py      LightGBM + baselines + evaluation
 ml/clusters.py            K-Means station clustering
 data/                     aqi_daily.parquet (25 MB) + quality reports
 models/                   trained model, predictions, clusters, metrics
-tests/                    100 automated tests
+tests/                    101 automated tests
 ```
 
 ## Run it locally
@@ -95,12 +95,12 @@ pip install -r requirements-dev.txt
 python -m pipeline.build_dataset --raw /path/to/raw   # ~2-3 min, writes data/
 python -m ml.train_forecast                           # ~20 s, writes models/
 python -m ml.clusters                                 # writes models/
-pytest                                                # 100 tests
+pytest                                                # 101 tests
 ```
 
 ## Tests
 
-`pytest` runs 100 checks:
+`pytest` runs 101 checks:
 - **AQI formula**: CPCB breakpoints, the 3-pollutant rule, category boundaries
 - **Pipeline**: tested on synthetic stations with known answers (16-hour rule, 8-hour ozone, sensor checks, no filling)
 - **Station fixes**

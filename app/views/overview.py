@@ -82,7 +82,7 @@ with c2.container(border=True):
                  color_discrete_map=CATEGORY_COLORS, text=cs["share"].map("{:.1%}".format),
                  hover_data={"range": True, "share": ":.1%", "category": False})
     fig.update_layout(showlegend=False, yaxis=dict(categoryorder="array", categoryarray=CATEGORIES[::-1], title=""),
-                      xaxis=dict(tickformat=".0%", title="Share of station-days"))
+                      xaxis=dict(tickformat=".0%", title="Share of station-days", range=[0, cs["share"].max() * 1.22]))
     fig.update_traces(textposition="outside", cliponaxis=False)
     ui.chart(fig, 470)
 
@@ -101,7 +101,7 @@ with c1.container(border=True):
                         hovertemplate="%{x}: %{y:.0f}")
     fig.update_layout(yaxis_title="Average AQI", xaxis=dict(dtick=1))
     ui.chart(fig, 360)
-    st.caption("Each station counts once per year. Trends lines only use station-years with at least "
+    st.caption("Each station counts once per year. Trend lines only use station-years with at least "
                "120 scored days; the fixed set needs 200+ days in every year shown.")
 
 with c2.container(border=True):
@@ -110,7 +110,8 @@ with c2.container(border=True):
     fig = px.bar(ds, x="share", y="label", orientation="h", text=ds["share"].map("{:.0%}".format))
     fig.update_traces(marker_color=ui.ACCENT, textposition="outside", cliponaxis=False)
     fig.update_layout(yaxis=dict(autorange="reversed", title=""),
-                      xaxis=dict(tickformat=".0%", title="Share of days it was the worst pollutant"))
+                      xaxis=dict(tickformat=".0%", title="Share of days it was the worst pollutant",
+                                 range=[0, ds["share"].max() * 1.2]))
     ui.chart(fig, 360)
 
 # findings ------------------------------------------------------------------

@@ -42,7 +42,7 @@ def test_no_imputed_constant(daily):
 def test_no_unknown_city_in_city_ranking(daily):
     cr = m.city_ranking(daily)
     assert not cr["city"].astype(str).str.startswith("Unknown").any()
-    assert "PCBA" not in set(cr["city"])
+    assert not cr["city"].astype(str).str.fullmatch(r"[A-Z]+PCB|PCBA|CECB|IMD|JMC").any()
 
 
 def test_files_small_enough_for_github():

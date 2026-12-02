@@ -40,6 +40,8 @@ BOARD_STATE = {
 
 # Operators that are not tied to one state: state cannot be recovered.
 UNKNOWN_OPERATORS = {"IMD", "NTPC", "GLENMARK"}
+# Other agency abbreviations used as a city name
+OTHER_AGENCIES = {"JMC"}
 
 # Real cities that were left without a state.
 CITY_STATE = {
@@ -75,6 +77,14 @@ def clean_stations(raw: pd.DataFrame) -> pd.DataFrame:
 
     is_op = un & city.isin(UNKNOWN_OPERATORS)
     s.loc[is_op, "city"] = "Unknown city (" + city[is_op] + ")"
+
+    # Stations in a known state whose "city" is also just an agency name
+    # (e.g. PB02 = "PPCB"): keep state and coordinates, but the city is unknown.
+    agency = ~un & city.isin(set(BOARD_STATE) | UNKNOWN_OPERATORS | OTHER_AGENCIES)
+    s.loc[agency, "city"] = "Unknown city (" + city[agency] + " network)"
+    # all-caps city names (PUNE, AHMEDABAD) -> normal case
+    caps = s["city"].astype(str).str.fullmatch(r"[A-Z ]{4,}") & ~agency & ~un
+    s.loc[caps, "city"] = s.loc[caps, "city"].str.title()
 
     s["state"] = s["state"].fillna(UNASSIGNED)
     s["state_source"] = s["state_source"].fillna("not recoverable")

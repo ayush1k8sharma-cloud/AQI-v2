@@ -1,10 +1,10 @@
 {
-  "built_at": "2026-12-02T18:23:48",
+  "built_at": "2026-12-02T19:36:22",
   "files": 546,
   "files_with_errors": 0,
   "stations_with_data": 546,
   "stations_with_known_location": 468,
-  "cities": 256,
+  "cities": 239,
   "states": 31,
   "raw_readings": 71862029,
   "values_before_checks": 429320162,

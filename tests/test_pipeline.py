@@ -119,3 +119,15 @@ def test_station_fixes():
     assert s.loc["UN30", "state"] == "Unassigned"
     assert s.loc["UN40", "state"] == "Unassigned" and s.loc["UN40", "state_source"] == "conflicting records"
     assert s.index.is_unique
+
+
+def test_agency_name_in_a_real_state_keeps_state_and_location():
+    raw = pd.DataFrame({
+        "station_code": ["PB02", "MH07"], "city": ["PPCB", "PUNE"], "state_code": ["PB", "MH"],
+        "latitude": [30.85, 18.76], "longitude": [75.85, 73.86], "elevation_m": 1, "topo_complexity": 0.1,
+        "coastal_proximity": 0.0, "valley_factor": 0.1, "pin_code": 1, "id": [1, 2],
+    })
+    s = clean_stations(raw).set_index("station_code")
+    assert s.loc["PB02", "state"] == "Punjab" and s.loc["PB02", "location_known"]
+    assert s.loc["PB02", "city"].startswith("Unknown city")
+    assert s.loc["MH07", "city"] == "Pune"
