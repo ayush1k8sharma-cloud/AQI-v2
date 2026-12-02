@@ -57,3 +57,19 @@ def test_explore_drilldown_other_station():
     at.selectbox(key="ex_state").set_value("Delhi").run()
     assert not at.exception
     assert at.metric[0].value not in ("—", "")
+
+
+def test_try_it_uses_real_readings_and_matches_saved_test_forecast():
+    import datetime as dt
+    import pandas as pd
+    preds = pd.read_parquet(ROOT / "models/forecast_test_predictions.parquet")
+    at = run("forecast")
+    at.selectbox(key="fc_station").set_value("PB03").run()
+    at.date_input(key="fc_date").set_value(dt.date(2024, 11, 3)).run()
+    assert not at.exception
+    real = pd.read_parquet(ROOT / "data/aqi_daily.parquet")
+    pb = real[real["station_code"] == "PB03"].set_index("date")["aqi"]
+    assert at.number_input[0].value == round(pb[pd.Timestamp("2024-11-03")])   # today's real AQI
+    saved = preds[(preds["station_code"] == "PB03") & (preds["date"] == pd.Timestamp("2024-11-04"))]
+    assert int(at.metric[0].value) == round(float(saved["forecast"].iloc[0]))
+    assert any("Actual AQI on 04 Nov" in m.value for m in at.markdown)

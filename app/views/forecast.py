@@ -9,7 +9,7 @@ import streamlit as st
 from app import components as ui
 from app import data
 from core.aqi import CATEGORIES, category_of
-from ml.features import FEATURE_LABELS, FEATURES, single_row
+from ml.features import FEATURE_LABELS, FEATURES, make_frame, single_row
 
 ui.page_header("Machine learning", "Forecast & Patterns",
                "A **supervised** model that predicts tomorrow's AQI for a station, and an "
@@ -20,6 +20,19 @@ sc = meta["test_scores"]
 stations = data.stations()
 
 tab_f, tab_c = st.tabs(["Next-day forecast", "Station clusters"])
+
+@st.cache_data
+def real_feature_rows(code: str) -> pd.DataFrame:
+    """The exact features the model used for this station, every scored day (incl. the last one)."""
+    d = data.daily()
+    return make_frame(d[d["station_code"] == code], data.stations(), require_target=False)
+
+
+def real_aqi_on(code: str, day: dt.date) -> float | None:
+    d = data.daily()
+    v = d.loc[(d["station_code"] == code) & (d["date"] == pd.Timestamp(day)), "aqi"]
+    return float(v.iloc[0]) if len(v) and pd.notna(v.iloc[0]) else None
+
 
 # ============================================================== forecast
 with tab_f:
@@ -33,33 +46,77 @@ with tab_f:
         pref = opts[(opts["state"] == "Punjab") & (opts["city"] == "Amritsar")]["station_code"]
         default = list(labels).index(pref.iloc[0]) if len(pref) else 0
         code = st.selectbox("Station", list(labels), index=default, format_func=labels.get, key="fc_station")
-        today = st.date_input("Today's date", dt.date(2024, 11, 10), key="fc_date")
+        today = st.date_input("Today's date", dt.date(2024, 11, 3), min_value=dt.date(2009, 1, 1),
+                              max_value=dt.date(2024, 12, 31), key="fc_date")
         prof = data.station_profile()
         p = prof[(prof["station_code"] == code) & (prof["month"] == today.month)]
-        typ_aqi = float(p["aqi"].iloc[0]) if len(p) and pd.notna(p["aqi"].iloc[0]) else 150.0
+
+        def typical_of(col, fallback):
+            return float(p[col].iloc[0]) if len(p) and pd.notna(p[col].iloc[0]) else fallback
+
+        real = real_feature_rows(code)
+        row = real[real["date"] == pd.Timestamp(today)]
+        have_real = len(row) == 1
+        r = row.iloc[0] if have_real else None
+
+        def real_or(col, fallback):
+            return float(r[col]) if have_real and pd.notna(r[col]) else fallback
+
+        typ_aqi = typical_of("aqi", 150.0)
+        d_today = real_or("aqi_today", typ_aqi)
+        d_yday = real_or("aqi_yesterday", d_today)
+        d_pm25 = real_or("pm25_today", typical_of("pm25", 60.0))
+        d_pm10 = real_or("pm10_today", typical_of("pm10", 120.0))
+        if have_real:
+            st.caption("Boxes are filled with this station's **real readings** for the chosen date. "
+                       "Change them to try your own values.")
+        else:
+            st.caption("No scored reading for this station on this date, so the boxes show its typical "
+                       "level for the month.")
+        k = f"{code}_{today}"
         with st.form("try_it"):
             a, b = st.columns(2)
-            aqi_today = a.number_input("Today's AQI", 0, 500, int(round(typ_aqi)))
-            aqi_yday = b.number_input("Yesterday's AQI", 0, 500, int(round(typ_aqi)))
-            pm25 = a.number_input("Today's PM2.5 (µg/m³)", 0.0, 1000.0,
-                                  float(round(p["pm25"].iloc[0], 0)) if len(p) and pd.notna(p["pm25"].iloc[0]) else 60.0)
-            pm10 = b.number_input("Today's PM10 (µg/m³)", 0.0, 1000.0,
-                                  float(round(p["pm10"].iloc[0], 0)) if len(p) and pd.notna(p["pm10"].iloc[0]) else 120.0)
+            aqi_today = a.number_input("Today's AQI", 0, 500, int(round(d_today)), key=f"fc_t_{k}")
+            aqi_yday = b.number_input("Yesterday's AQI", 0, 500, int(round(d_yday)), key=f"fc_y_{k}")
+            pm25 = a.number_input("Today's PM2.5 (µg/m³)", 0.0, 1000.0, float(round(d_pm25)), key=f"fc_p25_{k}")
+            pm10 = b.number_input("Today's PM10 (µg/m³)", 0.0, 1000.0, float(round(d_pm10)), key=f"fc_p10_{k}")
             go_btn = st.form_submit_button("Predict tomorrow", type="primary", width="stretch")
-        st_row = stations.set_index("station_code").loc[code].to_dict()
-        st_row.update(station_code=code, station_typical_aqi=float(typical.get(code, np.nan)))
-        X = single_row(st_row, prof, pd.Timestamp(today) + pd.Timedelta(days=1),
-                       aqi_today, pm25, pm10, aqi_yesterday=aqi_yday)
-        pred = float(np.clip(data.forecast_model().predict(X)[0], 0, 500))
+
+        edited = not have_real or (aqi_today, aqi_yday, pm25, pm10) != (
+            int(round(d_today)), int(round(d_yday)), float(round(d_pm25)), float(round(d_pm10)))
+        if have_real:
+            X = row.assign(station_typical_aqi=float(typical.get(code, np.nan)))[FEATURES].astype("float64")
+            if edited:  # put the user's values in, keep everything else real
+                dt_, dy = aqi_today - r["aqi_today"], aqi_yday - (r["aqi_yesterday"] if pd.notna(r["aqi_yesterday"]) else aqi_yday)
+                X["aqi_today"], X["aqi_yesterday"] = aqi_today, aqi_yday
+                X["pm25_today"], X["pm10_today"] = pm25, pm10
+                X["aqi_change_1d"] = aqi_today - aqi_yday
+                X["aqi_mean_3d"] = np.nanmean([aqi_today, aqi_yday, r["aqi_2days_ago"]])
+                X["aqi_mean_7d"] = r["aqi_mean_7d"] + (dt_ + dy) / 7
+        else:
+            st_row = stations.set_index("station_code").loc[code].to_dict()
+            st_row.update(station_code=code, station_typical_aqi=float(typical.get(code, np.nan)))
+            X = single_row(st_row, prof, pd.Timestamp(today) + pd.Timedelta(days=1),
+                           aqi_today, pm25, pm10, aqi_yesterday=aqi_yday)
+        pred = float(np.clip(data.forecast_model().predict(X[FEATURES])[0], 0, 500))
         lo = max(0, pred + meta["prediction_interval_80"]["low"])
         hi = min(500, pred + meta["prediction_interval_80"]["high"])
+        tomorrow = today + dt.timedelta(days=1)
+        actual = real_aqi_on(code, tomorrow)
         with st.container(border=True):
-            st.caption(f"Forecast for {(today + dt.timedelta(days=1)):%d %b %Y}")
+            st.caption(f"Forecast for {tomorrow:%d %b %Y}")
             st.metric("Tomorrow's AQI", f"{pred:.0f}", f"{pred - aqi_today:+.0f} vs today", delta_color="inverse")
             ui.aqi_badge(pred)
-            st.caption(f"80% of past forecasts landed within **{lo:.0f}–{hi:.0f}** for a forecast like this. "
-                       "Values the form doesn't ask for (NO₂, ozone, weather…) use the station's "
-                       "typical level for this month.")
+            st.caption(f"80% of past forecasts landed within **{lo:.0f}–{hi:.0f}** for a forecast like this.")
+            if actual is not None:
+                note = " (with your edited values)" if edited and have_real else ""
+                st.markdown(f"**Actual AQI on {tomorrow:%d %b}: {actual:.0f}** · forecast{note} was off by "
+                            f"**{abs(pred - actual):.0f}** points.")
+            if have_real:
+                st.caption("Everything the form doesn't ask for (NO₂, ozone, weather, 7-day average…) "
+                           "uses the station's real readings up to this date.")
+            else:
+                st.caption("Values the form doesn't ask for use the station's typical level for this month.")
 
     with c2.container(border=True):
         st.subheader("Predicted vs actual, 2024")

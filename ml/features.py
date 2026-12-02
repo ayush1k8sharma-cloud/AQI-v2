@@ -46,7 +46,7 @@ def station_typical(train: pd.DataFrame) -> pd.Series:
     return train.groupby("station_code", observed=True)["aqi"].median()
 
 
-def make_frame(daily: pd.DataFrame, stations: pd.DataFrame) -> pd.DataFrame:
+def make_frame(daily: pd.DataFrame, stations: pd.DataFrame, require_target: bool = True) -> pd.DataFrame:
     """One row per station-day t with features from day <= t and target = AQI on t+1.
 
     `station_typical_aqi` is added later (it must come from training years only).
@@ -74,7 +74,10 @@ def make_frame(daily: pd.DataFrame, stations: pd.DataFrame) -> pd.DataFrame:
     f.index.name = "date"
     f = f.reset_index()
     f["target_date"] = f["date"] + pd.Timedelta(days=1)
-    f = f[f["aqi_today"].notna() & f["target"].notna()].copy()
+    keep = f["aqi_today"].notna()
+    if require_target:
+        keep &= f["target"].notna()
+    f = f[keep].copy()
     add_calendar(f)
     meta = stations.assign(station_code=stations["station_code"].astype(str))
     f = f.merge(meta[["station_code", *STATIC]], on="station_code", how="left")
