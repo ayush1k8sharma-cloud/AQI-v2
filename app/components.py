@@ -68,7 +68,7 @@ def style_fig(fig: go.Figure, height: int = 380) -> go.Figure:
 
 
 CHART_CONFIG = {"displaylogo": False, "displayModeBar": False}
-MAP_CONFIG = {"displaylogo": False, "scrollZoom": False}  # page scroll never hijacked by the map
+MAP_CONFIG = {"displaylogo": False, "scrollZoom": False, "displayModeBar": False}  # page scroll never hijacked
 
 
 def chart(fig: go.Figure, height: int = 380) -> None:

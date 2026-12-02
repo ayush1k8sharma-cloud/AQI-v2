@@ -56,8 +56,8 @@ with t2:
     c1, c2 = st.columns([1, 1.3])
     with ui.card(c1):
         st.markdown("**Sensor checks (on 15-minute readings)**")
-        st.dataframe(checks, hide_index=True, width="stretch",
-                     column_config={"Values removed": st.column_config.NumberColumn(format="localized")})
+        st.table(checks.assign(**{"Values removed": checks["Values removed"].map(ui.fmt_int)})
+                 .set_index("Check"))
         st.caption(f"{q['files']} station files processed, {q['files_with_errors']} failed. Any failure "
                    "is logged with the file name and reason.")
     with ui.card(c2):

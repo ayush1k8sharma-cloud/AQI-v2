@@ -104,3 +104,13 @@ def test_calendar_places_days_correctly():
     assert z[6, 0] == 5          # Sun 7 Jan -> Severe (index 5), same week
     assert z[1, -1] == 2         # Tue 31 Dec -> Moderate, last week
     assert (~np.isnan(z)).sum() == 3  # only the 3 days with data are coloured
+
+
+def test_punjab_city_chart_has_no_unknown_cities():
+    at = run("punjab")
+    assert not at.exception
+    import json
+    for chart in at.get("plotly_chart"):
+        spec = json.loads(chart.proto.spec)
+        for trace in spec.get("data", []):
+            assert not any(str(y).startswith("Unknown") for y in trace.get("y", []) or [])

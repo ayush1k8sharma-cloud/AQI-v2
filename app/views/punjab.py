@@ -46,7 +46,8 @@ with ui.card(c1):
     ui.chart(fig, 380)
 with ui.card(c2):
     st.subheader("Cities")
-    cr = (s.groupby("city", observed=True)
+    known = s[m.is_known_city(s["city"])]
+    cr = (known.groupby("city", observed=True)
           .agg(median_aqi=("aqi", "median"), stations=("station_code", "nunique"), days=("aqi", "size"))
           .sort_values("median_aqi", ascending=False).reset_index())
     fig = px.bar(cr, x="median_aqi", y="city", orientation="h", text=cr["median_aqi"].round(0),

@@ -76,7 +76,7 @@ ml/train_forecast.py      LightGBM + baselines + evaluation
 ml/clusters.py            K-Means station clustering
 data/                     aqi_daily.parquet (25 MB) + quality reports
 models/                   trained model, predictions, clusters, metrics
-tests/                    105 automated tests
+tests/                    106 automated tests
 ```
 
 ## Run it locally
@@ -96,12 +96,12 @@ pip install -r requirements-dev.txt
 python -m pipeline.build_dataset --raw /path/to/raw   # ~2-3 min, writes data/
 python -m ml.train_forecast                           # ~20 s, writes models/
 python -m ml.clusters                                 # writes models/
-pytest                                                # 105 tests
+pytest                                                # 106 tests
 ```
 
 ## Tests
 
-`pytest` runs 105 checks:
+`pytest` runs 106 checks:
 - **AQI formula**: CPCB breakpoints, the 3-pollutant rule, category boundaries
 - **Pipeline**: tested on synthetic stations with known answers (16-hour rule, 8-hour ozone, sensor checks, no filling)
 - **Station fixes**
