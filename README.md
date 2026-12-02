@@ -56,7 +56,7 @@ and the shape of their year (12 monthly medians); k = 4 is chosen by silhouette 
 ## The app (8 pages)
 
 Overview · Trends · Explore (state → city → station) · Pollutants · Punjab Spotlight ·
-**Forecast & Patterns (ML)** · Methodology & data quality · About/FAQ.
+**Forecast & Patterns** (machine learning) · Methodology & data quality · About/FAQ.
 It has light and dark themes (menu ⋮ → Settings) and shared filters for years, state and season.
 
 ## Project structure

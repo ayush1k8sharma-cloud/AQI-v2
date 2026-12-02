@@ -11,7 +11,7 @@ pages = [
     st.Page(V + "explore.py", title="Explore", icon=":material/travel_explore:"),
     st.Page(V + "pollutants.py", title="Pollutants", icon=":material/science:"),
     st.Page(V + "punjab.py", title="Punjab Spotlight", icon=":material/location_on:"),
-    st.Page(V + "forecast.py", title="Forecast & Patterns (ML)", icon=":material/model_training:"),
+    st.Page(V + "forecast.py", title="Forecast & Patterns", icon=":material/model_training:"),
     st.Page(V + "methodology.py", title="Methodology", icon=":material/fact_check:"),
     st.Page(V + "about.py", title="About", icon=":material/info:"),
 ]
