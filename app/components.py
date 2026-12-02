@@ -100,9 +100,14 @@ def style_fig(fig: go.Figure, height: int = 380) -> go.Figure:
     return fig
 
 
+CHART_CONFIG = {"displaylogo": False, "displayModeBar": False}
+MAP_CONFIG = {"displaylogo": False, "scrollZoom": False}  # page scroll never hijacked by the map
+
+
 def chart(fig: go.Figure, height: int = 380) -> None:
+    is_map = any(t.type in ("scattermap", "scattermapbox") for t in fig.data)
     st.plotly_chart(style_fig(fig, height), width="stretch", theme="streamlit",
-                    config={"displaylogo": False})
+                    config=MAP_CONFIG if is_map else CHART_CONFIG)
 
 
 def page_header(kicker: str, title: str, intro: str) -> None:

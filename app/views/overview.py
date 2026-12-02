@@ -73,7 +73,7 @@ with ui.card(c1):
                                          "latitude": False, "longitude": False, "category": True})
         fig.update_layout(legend_title_text="", clickmode="event+select")
         event = st.plotly_chart(ui.style_fig(fig, 470), width="stretch", theme="streamlit",
-                                config={"displaylogo": False}, on_select="rerun",
+                                config=ui.MAP_CONFIG, on_select="rerun",
                                 selection_mode="points", key="ov_map")
         try:
             pts = event.selection.points
@@ -140,9 +140,14 @@ with ui.card():
         a, b = st.columns([1.4, 2])
         with a:
             sy = one.groupby("year")["aqi"].mean().reset_index()
-            fig = px.area(sy, x="year", y="aqi", markers=True, labels={"aqi": "Average AQI", "year": ""})
-            fig.update_traces(line=dict(color=ui.ACCENT, width=3), fillcolor="rgba(20,163,181,0.18)")
-            fig.update_layout(xaxis=dict(dtick=1), title=dict(text="Year by year", font_size=14))
+            sy["category"] = sy["aqi"].map(category_of)
+            fig = px.bar(sy, x="year", y="aqi", color="category", color_discrete_map=CATEGORY_COLORS,
+                         text=sy["aqi"].round(0), category_orders={"category": CATEGORIES},
+                         labels={"aqi": "Average AQI", "year": "", "category": ""})
+            fig.update_traces(marker_line_width=0, textposition="outside", cliponaxis=False)
+            fig.update_layout(xaxis=dict(dtick=1, type="category"), showlegend=False,
+                              yaxis=dict(range=[0, sy["aqi"].max() * 1.2]),
+                              title=dict(text="Average AQI, year by year", font_size=14))
             ui.chart(fig, 300)
         with b:
             if len(yrs) > 1:
@@ -177,7 +182,8 @@ with ui.card(c2):
     fig = px.bar(ds, x="share", y="label", orientation="h", text=ds["share"].map("{:.0%}".format),
                  color="label", color_discrete_sequence=["#14A3B5", "#8B6FE0", "#E07B39", "#3B82F6", "#2E9E5B"])
     fig.update_traces(textposition="outside", cliponaxis=False, marker_line_width=0)
-    fig.update_layout(showlegend=False, yaxis=dict(autorange="reversed", title=""),
+    fig.update_layout(showlegend=False,
+                      yaxis=dict(categoryorder="array", categoryarray=list(ds["label"])[::-1], title=""),
                       xaxis=dict(tickformat=".0%", title="Share of days it was the worst pollutant",
                                  range=[0, ds["share"].max() * 1.2]))
     ui.chart(fig, 360)
