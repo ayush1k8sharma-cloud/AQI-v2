@@ -206,6 +206,22 @@ def calendar_fig(one: pd.DataFrame, year: int) -> go.Figure:
     return fig
 
 
+def coverage_chart(cov: pd.DataFrame, height: int = 280) -> None:
+    """Stations per year; years with few stations shown in grey and labelled in plain words."""
+    from core.metrics import LIMITED_DATA_STATIONS
+    d = cov.assign(coverage=cov["limited_data"].map(
+        {True: f"Limited data (fewer than {LIMITED_DATA_STATIONS} stations)", False: "Enough stations"}))
+    fig = go.Figure()
+    for label, color in [("Enough stations", ACCENT),
+                         (f"Limited data (fewer than {LIMITED_DATA_STATIONS} stations)", "#9AA4B2")]:
+        part = d[d["coverage"] == label]
+        if len(part):
+            fig.add_bar(x=part["year"], y=part["stations"], name=label, marker_color=color,
+                        hovertemplate="%{x}: %{y} stations<extra></extra>")
+    fig.update_layout(xaxis=dict(dtick=1), yaxis_title="Stations reporting", barmode="overlay")
+    chart(fig, height)
+
+
 def category_legend() -> None:
     st.markdown("  ".join(f":{c}-badge[{cat}]" for cat, c in zip(
         CATEGORIES, ["green", "green", "yellow", "orange", "red", "red"])))

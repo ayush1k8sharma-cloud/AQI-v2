@@ -53,11 +53,7 @@ with tab_years:
                        f"across {n} stations.")
     with ui.card():
         st.markdown("**Stations reporting each year**")
-        fig = px.bar(yt, x="year", y="stations", color="limited_data",
-                     color_discrete_map={True: "#9AA4B2", False: ui.ACCENT},
-                     labels={"limited_data": "Limited data", "stations": "Stations"})
-        fig.update_layout(xaxis=dict(dtick=1))
-        ui.chart(fig, 260)
+        ui.coverage_chart(yt, 260)
 
 with tab_months:
     prof = m.monthly_profile(df)

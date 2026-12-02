@@ -1,5 +1,4 @@
 import pandas as pd
-import plotly.express as px
 import streamlit as st
 
 from app import components as ui
@@ -64,11 +63,7 @@ with t2:
     with ui.card(c2):
         st.markdown("**Stations reporting each year**")
         cov = m.coverage_by_year(data.daily())
-        fig = px.bar(cov, x="year", y="stations", color="limited_data",
-                     color_discrete_map={True: "#9AA4B2", False: ui.ACCENT},
-                     labels={"limited_data": f"Fewer than {m.LIMITED_DATA_STATIONS} stations"})
-        fig.update_layout(xaxis=dict(dtick=1))
-        ui.chart(fig, 300)
+        ui.coverage_chart(cov, 300)
         st.caption("2009–2014 have only 1–8 stations, so charts default to 2015 onwards and mark "
                    "earlier years as limited data.")
     with st.expander("Per-station quality report"):
