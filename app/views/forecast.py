@@ -8,7 +8,6 @@ import streamlit as st
 
 from app import components as ui
 from app import data
-from core.aqi import CATEGORIES, category_of
 from ml.features import FEATURE_LABELS, FEATURES, make_frame, single_row
 
 ui.page_header("Machine learning", "Forecast & Patterns",
@@ -103,7 +102,7 @@ with tab_f:
         hi = min(500, pred + meta["prediction_interval_80"]["high"])
         tomorrow = today + dt.timedelta(days=1)
         actual = real_aqi_on(code, tomorrow)
-        with st.container(key=f"kpi-{ui.aqi_tone(pred)}-forecast"):
+        with ui.card():
             st.caption(f"Forecast for {tomorrow:%d %b %Y}")
             st.metric("Tomorrow's AQI", f"{pred:.0f}", f"{pred - aqi_today:+.0f} vs today", delta_color="inverse")
             ui.aqi_badge(pred)

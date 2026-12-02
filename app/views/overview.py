@@ -39,9 +39,8 @@ if len(panel) >= 2:
             f"**{change:+.0%}**. Comparing the same stations avoids the false improvement caused by "
             "cleaner new stations joining.")
 if last["stations"]:
-    cat = category_of(last["median_aqi"])
     ui.kpi(left, f"Typical day in {last_year} · median AQI", f"{last['median_aqi']:.0f}",
-           f"**{cat}** · {note}", tone=ui.aqi_tone(last["median_aqi"]))
+           note, tone=ui.aqi_tone(last["median_aqi"]))
 else:
     ui.kpi(left, f"Typical day in {last_year}", "—", note)
 
@@ -127,7 +126,7 @@ with ui.card():
         worst = prof.sort_values("aqi").iloc[-1] if len(prof) else None
         med = float(one["aqi"].median())
         cols = st.columns(4)
-        ui.kpi(cols[0], "Median AQI", f"{med:.0f}", category_of(med) or "", tone=ui.aqi_tone(med))
+        ui.kpi(cols[0], "Median AQI", f"{med:.0f}", tone=ui.aqi_tone(med))
         ui.kpi(cols[1], "Worst month", worst["month_name"] if worst is not None else "—",
                f"median AQI {worst['aqi']:.0f}" if worst is not None else "", tone="violet")
         ui.kpi(cols[2], "Days Poor or worse",
@@ -180,8 +179,8 @@ with ui.card(c2):
     st.subheader("What sets the AQI")
     ds = m.dominant_shares(df).head(5)
     fig = px.bar(ds, x="share", y="label", orientation="h", text=ds["share"].map("{:.0%}".format),
-                 color="label", color_discrete_sequence=["#14A3B5", "#8B6FE0", "#E07B39", "#3B82F6", "#2E9E5B"])
-    fig.update_traces(textposition="outside", cliponaxis=False, marker_line_width=0)
+                 )
+    fig.update_traces(marker_color=ui.ACCENT, textposition="outside", cliponaxis=False, marker_line_width=0)
     fig.update_layout(showlegend=False,
                       yaxis=dict(categoryorder="array", categoryarray=list(ds["label"])[::-1], title=""),
                       xaxis=dict(tickformat=".0%", title="Share of days it was the worst pollutant",

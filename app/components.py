@@ -1,10 +1,10 @@
 """Shared building blocks so every page looks the same.
 
 Everything uses Streamlit's own elements (metrics, containers, badges).
-One small stylesheet (inject_style) adds colour: it only targets containers
-we gave a key ("card-", "kpi-", "insight-", "hero"), and uses translucent
-colours so it looks right in both the light and dark themes. No data is
-ever written into HTML.
+One small stylesheet (inject_style) gives keyed containers ("card-", "kpi-",
+"insight-", "hero") a quiet, consistent card style that works in both themes.
+Colour is reserved for meaning: the AQI category colours. No data is ever
+written into HTML.
 """
 
 from __future__ import annotations
@@ -25,56 +25,23 @@ DEFAULT_YEARS = (2015, 2024)
 SEASONS = ["All seasons", "Winter", "Summer", "Monsoon", "Post-monsoon"]
 SEASON_HELP = "Winter: Dec–Feb · Summer: Mar–May · Monsoon: Jun–Sep · Post-monsoon: Oct–Nov"
 
-# tone -> (fill colour, readable text colour in both themes)
-TONES = {
-    "teal": ("#14A3B5", "#14A3B5"), "violet": ("#8B6FE0", "#8B6FE0"), "orange": ("#E07B39", "#E07B39"),
-    "blue": ("#3B82F6", "#3B82F6"), "rose": ("#E0533F", "#E0533F"), "green": ("#2E9E5B", "#2E9E5B"),
-    "lime": ("#8DBF3F", "#5E9A1F"), "amber": ("#E5B92E", "#B8860B"), "maroon": ("#8E1B1B", "#C0392B"),
-}
-CATEGORY_TONE = {"Good": "green", "Satisfactory": "lime", "Moderate": "amber", "Poor": "orange",
-                 "Very Poor": "rose", "Severe": "maroon"}
 _ids = itertools.count()
 
 
-def _rgba(hex_color: str, a: float) -> str:
-    h = hex_color.lstrip("#")
-    return f"rgba({int(h[0:2], 16)},{int(h[2:4], 16)},{int(h[4:6], 16)},{a})"
-
-
 def inject_style() -> None:
-    """Colourful cards, hero banner and buttons (theme-safe, translucent colours)."""
-    tones = []
-    for name, (fill, text) in TONES.items():
-        tones.append(
-            f'[class*="st-key-kpi-{name}-"]{{background:linear-gradient(135deg,{_rgba(fill, .24)},{_rgba(fill, .05)});'
-            f'border:1px solid {_rgba(fill, .45)};border-top:4px solid {fill};}}'
-            f'[class*="st-key-kpi-{name}-"] [data-testid="stMetricValue"]{{color:{text};}}'
-            f'[class*="st-key-insight-{name}-"]{{background:linear-gradient(135deg,{_rgba(fill, .18)},{_rgba(fill, .03)});'
-            f'border:1px solid {_rgba(fill, .35)};}}')
+    """A quiet, consistent look: neutral cards, one accent colour, AQI colours only where they mean something."""
     css = """
-.stApp{background-image:radial-gradient(900px 480px at 0% -8%,rgba(20,163,181,.13),transparent 60%),
- radial-gradient(800px 460px at 100% -6%,rgba(139,111,224,.12),transparent 60%);}
-[class*="st-key-card-"]{background:linear-gradient(180deg,rgba(127,127,127,.07),rgba(127,127,127,.02));
- border:1px solid rgba(127,127,127,.22);border-radius:18px;padding:18px 20px 12px;
- box-shadow:0 1px 2px rgba(0,0,0,.06),0 10px 28px rgba(0,0,0,.07);transition:box-shadow .2s,transform .2s;}
-[class*="st-key-card-"]:hover{box-shadow:0 2px 4px rgba(0,0,0,.08),0 16px 36px rgba(0,0,0,.13);}
-[class*="st-key-kpi-"]{border-radius:16px;padding:14px 18px 10px;transition:transform .18s,box-shadow .18s;}
-[class*="st-key-kpi-"]:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(0,0,0,.16);}
-[class*="st-key-kpi-"] [data-testid="stMetricLabel"] p{text-transform:uppercase;letter-spacing:.05em;
- font-size:.78rem;font-weight:600;opacity:.85;}
-[class*="st-key-kpi-"] [data-testid="stMetricValue"]{font-family:"Space Grotesk",sans-serif;font-weight:700;}
-[class*="st-key-insight-"]{border-radius:16px;padding:16px 18px;height:100%;transition:transform .18s;}
-[class*="st-key-insight-"]:hover{transform:translateY(-2px);}
-.st-key-hero{border-radius:24px;padding:26px 30px 20px;margin-bottom:6px;
- background:linear-gradient(120deg,rgba(20,163,181,.20),rgba(139,111,224,.16) 55%,rgba(224,123,57,.12));
- border:1px solid rgba(127,127,127,.20);}
-.st-key-hero h1{background:linear-gradient(90deg,#14A3B5,#8B6FE0 60%,#E07B39);-webkit-background-clip:text;
- background-clip:text;color:transparent !important;}
-[data-testid^="stBaseButton-primary"]{background:linear-gradient(90deg,#14A3B5,#8B6FE0) !important;
- border:0 !important;color:#fff !important;font-weight:600;}
-[data-testid^="stBaseButton-primary"]:hover{filter:brightness(1.08);}
+[class*="st-key-card-"],[class*="st-key-kpi-"],[class*="st-key-insight-"]{
+ border:1px solid rgba(127,127,127,.24);border-radius:12px;background:rgba(127,127,127,.04);}
+[class*="st-key-card-"]{padding:18px 20px 10px;}
+[class*="st-key-kpi-"]{padding:14px 18px 8px;}
+[class*="st-key-insight-"]{padding:16px 18px;height:100%;}
+[class*="st-key-kpi-"] [data-testid="stMetricLabel"] p{text-transform:uppercase;letter-spacing:.06em;
+ font-size:.74rem;font-weight:600;opacity:.75;}
+[class*="st-key-kpi-"] [data-testid="stMetricValue"]{font-family:"Space Grotesk",sans-serif;font-weight:600;}
+.st-key-hero [data-testid="stCaptionContainer"] p{color:#14A3B5;font-weight:600;letter-spacing:.08em;}
 """
-    st.html("<style>" + css + "".join(tones) + "</style>")
+    st.html("<style>" + css + "</style>")
 
 
 def card(parent=None):
@@ -152,21 +119,30 @@ def filter_bar(df: pd.DataFrame, show_state: bool = True, show_season: bool = Tr
 
 
 # ---------------------------------------------------------------- blocks
+BADGE = {"Good": "green", "Satisfactory": "green", "Moderate": "yellow", "Poor": "orange",
+         "Very Poor": "red", "Severe": "red"}
+
+
 def kpi(col, label: str, value: str, note: str = "", help: str | None = None,
-        tone: str = "teal") -> None:
-    with col.container(key=f"kpi-{tone}-{next(_ids)}"):
+        tone: str = "neutral") -> None:
+    """Neutral KPI card. A tone from aqi_tone() adds that AQI category's badge; other tones are ignored."""
+    with col.container(key=f"kpi-{next(_ids)}"):
         st.metric(label, value, help=help)
+        if tone.startswith("aqi:"):
+            cat = tone[4:]
+            st.markdown(f":{BADGE[cat]}-badge[{cat}]")
         if note:
             st.caption(note)
 
 
 def aqi_tone(value: float) -> str:
     cat = category_of(value) if value is not None and not pd.isna(value) else None
-    return CATEGORY_TONE.get(cat, "teal")
+    return f"aqi:{cat}" if cat else "neutral"
 
 
-def insight(title: str, body: str, tone: str = "teal", icon: str = ":material/insights:") -> None:
-    with st.container(key=f"insight-{tone}-{next(_ids)}"):
+def insight(title: str, body: str, tone: str = "", icon: str = ":material/insights:") -> None:
+    """A neutral note card. `tone` is accepted for compatibility and not used."""
+    with st.container(key=f"insight-{next(_ids)}"):
         st.markdown(f"{icon} **{title}**")
         st.markdown(body)
 
