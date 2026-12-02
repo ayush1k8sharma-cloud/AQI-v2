@@ -1,0 +1,38 @@
+{
+  "k_scores": {
+    "3": {
+      "silhouette": 0.19266465306282043,
+      "inertia": 4010.802734375
+    },
+    "4": {
+      "silhouette": 0.19392786920070648,
+      "inertia": 3519.14404296875
+    },
+    "5": {
+      "silhouette": 0.1919061690568924,
+      "inertia": 3209.6591796875
+    },
+    "6": {
+      "silhouette": 0.18583115935325623,
+      "inertia": 3003.49462890625
+    },
+    "7": {
+      "silhouette": 0.18868166208267212,
+      "inertia": 2849.75048828125
+    }
+  },
+  "chosen_k": 4,
+  "stations_clustered": 499,
+  "names": {
+    "0": "Clean and steady",
+    "1": "Moderate, winter rise",
+    "2": "Sharp winter peak",
+    "3": "High all year, worst in winter"
+  },
+  "sizes": {
+    "0": 94,
+    "1": 167,
+    "2": 85,
+    "3": 153
+  }
+}

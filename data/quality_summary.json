@@ -1,0 +1,27 @@
+{
+  "built_at": "2026-12-02T18:23:48",
+  "files": 546,
+  "files_with_errors": 0,
+  "stations_with_data": 546,
+  "stations_with_known_location": 468,
+  "cities": 256,
+  "states": 31,
+  "raw_readings": 71862029,
+  "values_before_checks": 429320162,
+  "removed_negative_or_zero": 1600248,
+  "removed_ceiling": 16027,
+  "removed_stuck": 3041694,
+  "removed_pm25_above_pm10": 142700,
+  "values_after_checks": 424519493,
+  "station_days_with_any_pollutant": 754118,
+  "station_days_with_aqi": 696644,
+  "first_date": "2009-01-01",
+  "last_date": "2024-12-31",
+  "state_fixes": {
+    "source file": 447,
+    "pollution board name": 67,
+    "city name": 20,
+    "conflicting records": 6,
+    "not recoverable": 6
+  }
+}

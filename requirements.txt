@@ -1,0 +1,7 @@
+# Runtime for the Streamlit app (tested with Python 3.13)
+streamlit==1.68.0
+pandas==3.0.5
+numpy==2.5.3
+pyarrow==26.0.1
+plotly==7.2.0
+lightgbm==4.7.0

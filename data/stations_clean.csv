@@ -1,0 +1,547 @@
+station_code,city,state,state_source,location_known,latitude,longitude,elevation_m,topo_complexity,coastal_proximity,valley_factor,first_date,last_date,days_with_aqi,median_aqi
+DL01,Dwarka,Delhi,source file,True,28.6109477,77.03845634,215.0,0.7,0.0,0.8,2009-01-01,2024-12-31,3055,226.0
+DL02,New Delhi,Delhi,source file,True,28.6281909,77.2410437,212.0,0.7,0.0,0.8,2009-01-03,2024-12-31,3734,228.0
+DL03,Delhi,Delhi,source file,True,28.75081525,77.11627652,217.0,0.7,0.0,0.9,2009-01-01,2024-12-31,2491,200.0
+CG01,Pawaras,Chhattisgarh,source file,True,18.388855,81.683361,212.0,0.5,0.370772,0.6,2015-11-19,2024-12-31,2704,152.0
+RJ01,Alwar,Rajasthan,source file,True,27.550006,76.611703,286.0,0.3,0.0,0.95,2017-10-19,2024-12-31,2486,88.0
+RJ02,Bhiwadi,Rajasthan,source file,True,28.202045,76.817954,252.0,0.6,0.0,0.5,2017-10-31,2024-12-31,2446,209.0
+UN01,Unknown city (conflicting records),Unassigned,conflicting records,False,,,,,,,2023-09-02,2024-12-31,447,63.0
+GJ01,Shrinathgadh,Gujarat,source file,True,21.862938,70.909236,131.0,0.3,0.556947,0.6,2017-10-31,2024-12-31,2501,109.0
+WB01,Indira Colony,West Bengal,source file,True,22.703568,88.536384,7.0,0.4,0.625303,0.9,2017-10-17,2024-12-31,2540,111.0
+RJ03,Jaipur,Rajasthan,source file,True,26.894094,75.79277,417.0,0.3,0.0,0.95,2017-10-25,2024-12-31,2567,114.0
+RJ04,Udaipur,Rajasthan,source file,True,24.576885,73.709683,568.0,0.5,0.145781,0.2,2017-10-24,2024-12-31,2535,107.0
+UN02,Unknown city (conflicting records),Unassigned,conflicting records,False,,,,,,,2023-09-05,2024-12-31,481,120.0
+BR01,Manpur,Bihar,source file,True,24.8052378,85.0287384,112.0,0.2,0.20025,0.95,2018-02-03,2024-12-26,2328,78.0
+DL04,Delhi,Delhi,source file,True,28.702714,77.193991,218.0,0.7,0.0,0.9,2018-02-08,2024-12-31,2478,98.0
+PB01,Phagwara,Punjab,source file,True,31.230175,75.762694,241.0,0.8,0.0,0.3,2018-02-08,2024-12-31,2474,102.0
+KA01,Hubballi,Karnataka,source file,True,15.33663,75.125215,617.0,0.7,0.674084,0.1,2018-04-06,2024-12-31,1820,78.0
+HR01,Rohtak,Haryana,source file,True,28.893438,76.608948,223.0,0.6,0.0,0.5,2016-01-02,2024-12-31,2698,125.0
+RJ05,Ratanpura,Rajasthan,source file,True,27.439746,75.695806,509.0,0.4,0.0,0.8,2018-04-27,2024-12-31,2270,107.0
+UN03,Unknown city (conflicting records),Unassigned,conflicting records,False,,,,,,,2023-12-21,2024-12-28,277,54.0
+UP01,Shastri Nagar,Uttar Pradesh,source file,True,25.46445,80.34791,124.0,0.2,0.0,0.95,2018-07-07,2024-12-31,1549,74.0
+KA02,Bengaluru South City Corporation,Karnataka,source file,True,12.9151772,77.6102821,911.0,0.5,0.643645,0.2,2009-03-01,2024-12-31,2634,71.0
+KA03,Bengaluru West City Corporation,Karnataka,source file,True,13.0330515,77.5332233,915.0,0.5,0.641491,0.2,2009-01-15,2024-12-31,2684,69.0
+UN04,Unknown city (conflicting records),Unassigned,conflicting records,False,,,,,,,2023-10-24,2024-12-31,428,119.5
+MH01,Wadgaon Kolhati,Maharashtra,source file,True,19.838964,75.246586,529.0,0.6,0.346088,0.4,2017-09-22,2024-12-31,2231,91.0
+PB02,PPCB,Punjab,source file,True,30.85077,75.706631,244.0,0.8,0.0,0.5,2017-08-23,2024-12-31,2603,105.0
+JH01,Jamshedpur,Jharkhand,source file,True,22.806013,86.193541,154.0,0.3,0.429949,0.6,2018-01-03,2024-12-29,936,126.0
+PB03,Amritsar,Punjab,source file,True,31.622369,74.87966,238.0,0.8,0.0,0.3,2017-03-01,2024-12-31,2617,103.0
+UP02,Vikram Nagar,Uttar Pradesh,source file,True,26.7908341,80.8701804,129.0,0.3,0.0,0.95,2010-01-01,2024-12-31,3196,171.5
+TN01,Chennai,Tamil Nadu,source file,True,13.013582,80.22441,12.0,0.4,0.63353,0.8,2009-02-01,2024-12-31,3208,66.0
+MH02,Pune,Maharashtra,source file,True,18.483194,73.809359,565.0,0.6,0.558285,0.4,2015-06-18,2024-12-31,2405,92.0
+TN02,Chennai,Tamil Nadu,source file,True,12.996784,80.191352,14.0,0.4,0.632094,0.8,2009-01-15,2024-12-31,3073,88.0
+KL01,Thrissur,Kerala,source file,True,10.524873,76.189119,13.0,0.4,0.934164,0.8,2009-01-15,2024-12-31,2953,201.0
+MH03,Solapur,Maharashtra,source file,True,17.670351,75.9142,472.0,0.5,0.443575,0.7,2016-01-01,2024-12-31,1776,110.0
+MH04,Nagpur,Maharashtra,source file,True,21.154924,79.078932,317.0,0.4,0.0,0.4,2016-05-01,2024-12-31,2686,104.0
+MH05,Nashik,Maharashtra,source file,True,20.00601,73.781441,585.0,0.6,0.453665,0.5,2016-04-08,2024-12-31,2642,86.0
+TN03,Chennai,Tamil Nadu,source file,True,13.127883,80.2698783,4.0,0.4,0.629176,0.8,2009-02-01,2024-12-31,3188,90.0
+HR02,Pahari,Haryana,source file,True,28.30487,76.71007,235.0,0.6,0.0,0.5,2017-12-31,2024-12-31,1980,165.0
+UN05,Unknown city (conflicting records),Unassigned,conflicting records,False,,,,,,,2019-06-25,2024-12-31,1938,167.0
+TN04,Tiruchirappalli,Tamil Nadu,source file,True,10.825638,78.686358,76.0,0.3,0.754501,0.6,2019-01-01,2024-12-31,2000,106.0
+UN06,Unknown city (conflicting records),Unassigned,conflicting records,False,,,,,,,2023-12-02,2024-12-31,360,100.5
+UN07,Unknown city (HSPCB network),Haryana,pollution board name,False,,,,,,,2019-01-09,2024-12-24,1970,114.0
+GJ02,Ankleshwar,Gujarat,source file,True,21.613904,73.047958,28.0,0.3,0.401364,0.7,2019-02-05,2024-12-31,1885,108.0
+UN08,Unknown city (GPCB network),Gujarat,pollution board name,False,,,,,,,2019-02-05,2024-12-31,2026,77.0
+GJ03,Ahmedabad,Gujarat,source file,True,22.975292,72.643021,46.0,0.3,0.340439,0.6,2019-02-05,2024-12-31,2078,110.0
+MP01,Sahilara,Madhya Pradesh,source file,True,24.245881,80.727373,364.0,0.3,0.0,0.95,2019-02-08,2024-12-31,1599,50.0
+GJ04,Jamnagar,Gujarat,source file,True,22.413438,70.055821,30.0,0.3,0.587402,0.6,2019-02-13,2024-12-31,1955,110.0
+MP02,Sagar,Madhya Pradesh,source file,True,23.864212,78.747389,545.0,0.5,0.0,0.2,2020-01-22,2024-12-31,1497,69.0
+KL02,Irinjalakuda,Kerala,source file,True,10.3470707,76.2160173,16.0,0.4,0.943912,0.8,2020-01-23,2024-12-31,731,111.0
+MP03,Orchha,Madhya Pradesh,source file,True,25.353019,78.63686,221.0,0.3,0.0,0.95,2020-01-24,2024-12-31,509,95.0
+TN05,Chennai,Tamil Nadu,source file,True,13.07,80.212517,14.0,0.4,0.628452,0.8,2020-11-08,2024-12-31,1378,57.0
+TN06,Chennai,Tamil Nadu,source file,True,12.952886,80.216424,1.0,0.4,0.637353,0.8,2020-12-18,2024-12-31,1407,64.0
+TN07,Chennai,Tamil Nadu,source file,True,13.093387,80.287647,14.0,0.4,0.633113,0.8,2020-11-08,2024-12-31,1396,66.0
+TN08,Chennai,Tamil Nadu,source file,True,13.141707,80.248718,8.0,0.4,0.626432,0.8,2020-11-08,2024-12-31,1389,64.0
+TN09,TNPCB,Tamil Nadu,source file,True,12.9579101,79.1448999,207.0,0.5,0.552057,0.6,2020-11-08,2024-12-31,1433,55.0
+DL05,New Delhi,Delhi,source file,True,28.5894262,77.2128306,215.0,0.7,0.0,0.8,2020-11-14,2024-12-31,689,177.0
+MH06,Mumbai,Maharashtra,source file,True,19.2267228,72.8619328,25.0,0.3,0.582927,0.6,2020-11-14,2024-12-31,1210,107.0
+MH07,PUNE,Maharashtra,source file,True,18.762433,73.815469,665.0,0.6,0.538118,0.4,2020-11-14,2024-12-31,1076,101.0
+MH08,Alandi,Maharashtra,source file,True,18.6772446,73.8981129,572.0,0.6,0.537334,0.4,2020-11-24,2024-12-31,667,99.0
+MH09,Pune,Maharashtra,source file,True,18.5007741,73.9379146,573.0,0.6,0.546594,0.4,2021-01-13,2024-12-30,381,94.0
+MH10,Pimpri-Chinchwad,Maharashtra,source file,True,18.6639272,73.7676499,608.0,0.6,0.548978,0.4,2020-11-14,2024-12-30,809,86.0
+MH11,Pune,Maharashtra,source file,True,18.5295572,73.84914055,560.0,0.6,0.551755,0.4,2020-11-14,2024-12-31,1112,132.0
+WB02,Jaigaon,West Bengal,source file,True,26.858816,89.38094,218.0,0.4,0.401194,0.4,2020-12-29,2024-12-31,1288,89.0
+KA04,Naubad,Karnataka,source file,True,17.929851,77.481988,666.0,0.6,0.296988,0.4,2021-01-02,2024-12-31,669,90.0
+UN09,Srinagar,Jammu & Kashmir,city name,True,34.06944,74.825,1582.0,1.0,0.0,0.05,2021-02-10,2024-12-30,922,72.0
+GJ05,AHMEDABAD,Gujarat,source file,True,22.98452765,72.52806303,40.0,0.3,0.349119,0.6,2021-06-05,2024-12-31,839,118.0
+CG02,Bhilai,Chhattisgarh,source file,True,21.200086,81.353446,300.0,0.4,0.148316,0.4,2021-11-17,2024-12-31,638,58.0
+UN10,Agartala,Tripura,city name,True,23.8148452,91.2680827,23.0,0.3,0.766894,0.6,2022-03-15,2024-12-31,895,103.0
+AS01,Guwahati,Assam,source file,True,26.174722,91.774975,55.0,0.3,0.598679,0.6,2022-09-20,2024-12-31,769,86.0
+MH12,Mumbai,Maharashtra,source file,True,19.043878,72.893456,9.0,0.3,0.593342,0.6,2023-01-13,2024-12-31,558,108.0
+UN11,Unknown city (OSPCB network),Odisha,pollution board name,False,,,,,,,2023-01-13,2024-12-31,540,103.0
+UN12,Unknown city (GLENMARK),Unassigned,not recoverable,False,,,,,,,2023-03-14,2024-12-27,141,52.0
+JH02,Dhanbad,Jharkhand,source file,True,23.80096,86.433255,235.0,0.4,0.381153,0.4,2023-02-28,2024-12-31,321,184.0
+MH13,Pimpri-Chinchwad,Maharashtra,source file,True,18.636125,73.800066,562.0,0.6,0.548266,0.4,2024-08-07,2024-12-31,137,104.0
+HR03,Gurugram,Haryana,source file,True,28.488447,77.091247,244.0,0.7,0.0,0.8,2018-12-06,2024-12-27,2055,144.0
+MH14,MPCB,Maharashtra,source file,True,19.975926,79.236644,197.0,0.4,0.05997,0.8,2016-08-23,2024-08-13,1962,96.0
+HR04,Bahadurgarh,Haryana,source file,True,28.685769,76.953735,205.0,0.7,0.0,0.8,2019-01-05,2024-12-26,2032,143.0
+PB04,Ludhiana,Punjab,source file,True,30.889971,75.915196,252.0,0.8,0.0,0.5,2019-01-11,2024-12-24,1945,144.0
+UN13,Unknown city (HSPCB network),Haryana,pollution board name,False,,,,,,,2019-01-04,2024-12-18,1967,137.0
+KA05,Davangere,Karnataka,source file,True,14.466562,75.919734,602.0,0.6,0.671299,0.4,2019-01-09,2024-12-17,1929,166.0
+UN14,Unknown city (HSPCB network),Haryana,pollution board name,False,,,,,,,2019-01-08,2024-12-18,2105,120.0
+BR02,Amarpur,Bihar,source file,True,25.03967,86.90247,65.0,0.2,0.334672,0.95,2019-01-15,2024-12-18,2052,106.0
+HR05,Murthal,Haryana,source file,True,29.03976,77.09024,220.0,0.6,0.0,0.6,2018-12-29,2024-12-18,1805,142.0
+HR06,Chhaju Nagar,Haryana,source file,True,28.106396,77.370496,198.0,0.5,0.0,0.7,2019-01-09,2024-12-18,2040,105.0
+UN15,Unknown city (HSPCB network),Haryana,pollution board name,False,,,,,,,2019-01-10,2024-12-18,1825,133.0
+UN16,Unknown city (HSPCB network),Haryana,pollution board name,False,,,,,,,2019-01-10,2024-12-17,1981,100.0
+UN17,Shimla,Himachal Pradesh,city name,True,31.109083,77.16379,2064.0,1.0,0.0,0.05,2019-01-11,2024-12-17,2052,130.0
+UN18,Unknown city (HSPCB network),Haryana,pollution board name,False,,,,,,,2019-02-13,2024-12-18,2023,115.0
+TN10,Cuddalore,Tamil Nadu,source file,True,11.747868,79.745218,13.0,0.3,0.701317,0.6,2023-03-14,2024-12-16,424,33.0
+WB03,Ghatal,West Bengal,source file,True,22.659917,87.737287,10.0,0.3,0.564267,0.6,2023-11-29,2024-08-23,55,150.0
+AS02,Dhemaji,Assam,source file,True,27.4894645,94.5425052,109.0,0.3,0.472974,0.7,2023-12-22,2024-08-02,178,132.0
+MH15,Pune,Maharashtra,source file,True,18.5159565,73.81504121,597.0,0.6,0.555475,0.4,2021-01-13,2024-02-13,420,75.0
+MH16,Pimpri-Chinchwad,Maharashtra,source file,True,18.6210093,73.8501298,592.0,0.6,0.545173,0.4,2020-11-14,2024-07-31,627,98.0
+KL03,Kochi,Kerala,source file,True,9.9651009,76.31873137,8.0,0.4,0.964079,0.8,2020-01-23,2024-03-12,1184,84.0
+UP03,Kanpur,Uttar Pradesh,source file,True,26.4609135,80.3217588,129.0,0.2,0.0,0.95,2020-12-17,2023-11-22,474,75.5
+KL04,Kozhikode,Kerala,source file,True,11.248138,75.7846487,12.0,0.4,0.914671,0.8,2020-01-23,2023-03-14,844,58.0
+KL05,Ernakulam,Kerala,source file,True,9.9859094,76.28347215,9.0,0.4,0.965673,0.8,2020-01-25,2022-11-18,827,68.0
+MH17,Mumbai,Maharashtra,source file,True,19.054979,72.84022,5.0,0.3,0.596937,0.6,2015-01-01,2021-12-23,1946,98.0
+UN19,Unknown city (MPCB network),Maharashtra,pollution board name,False,,,,,,,2009-06-13,2020-04-08,1499,98.0
+MH18,Mumbai,Maharashtra,source file,True,19.154192,72.926899,92.0,0.3,0.582907,0.6,2016-08-24,2016-12-31,116,372.5
+HR07,Faridabad,Haryana,source file,True,28.480808,77.304862,213.0,0.6,0.0,0.6,2017-08-31,2024-12-31,2463,193.0
+DL06,Delhi,Delhi,source file,True,28.728594,77.199325,213.0,0.7,0.0,0.8,2017-08-31,2024-12-31,1545,197.0
+UN20,Unknown city (IMD),Unassigned,not recoverable,False,,,,,,,2017-08-31,2024-12-31,2404,178.0
+DL07,Delhi,Delhi,source file,True,28.556463,77.0867,225.0,0.7,0.0,0.8,2017-09-08,2024-12-31,2455,160.0
+UN21,Unknown city (IMD),Unassigned,not recoverable,False,,,,,,,2017-09-08,2024-12-31,2360,147.0
+KL06,IMD,Kerala,source file,True,8.552819,76.939413,65.0,0.3,0.981865,0.6,2017-09-08,2024-12-31,2513,142.0
+DL08,Delhi,Delhi,source file,True,28.591496,77.230211,215.0,0.7,0.0,0.8,2017-09-08,2024-12-31,2537,143.0
+UN22,Unknown city (IMD),Unassigned,not recoverable,False,,,,,,,2017-09-02,2024-12-31,2499,178.0
+DL09,Delhi,Delhi,source file,True,28.6515829,77.1582587,225.0,0.7,0.0,0.9,2009-01-01,2024-12-31,3266,210.0
+DL10,Delhi,Delhi,source file,True,28.675872,77.321312,204.0,0.7,0.0,0.8,2009-01-01,2024-12-31,3793,227.0
+DL11,Delhi,Delhi,source file,True,28.6517178,77.2219388,226.0,0.7,0.0,0.8,2009-01-01,2024-12-31,2697,201.0
+DL12,New Delhi,Delhi,source file,True,28.6409738,77.205123,227.0,0.7,0.0,0.8,2011-04-25,2024-12-31,3566,178.0
+KA06,Bengaluru East City Corporation,Karnataka,source file,True,13.0005575,77.67544843,909.0,0.5,0.632077,0.2,2011-04-25,2024-12-31,3677,213.0
+DL13,Delhi,Delhi,source file,True,28.6713863,77.1407175,213.0,0.7,0.0,0.9,2011-04-25,2024-12-31,3496,214.0
+RJ06,Jaipur,Rajasthan,source file,True,26.915929,75.801463,436.0,0.3,0.0,0.95,2017-07-01,2024-12-31,2256,127.0
+RJ07,Jaipur,Rajasthan,source file,True,26.894094,75.79277,417.0,0.3,0.0,0.95,2017-10-14,2024-12-31,2573,106.0
+UP04,Moradabad,Uttar Pradesh,source file,True,28.835925,78.776012,202.0,0.6,0.0,0.5,2017-09-15,2022-01-11,1104,217.0
+GJ06,Anand,Gujarat,source file,True,22.559118,72.961052,41.0,0.3,0.343306,0.6,2017-09-06,2024-12-31,2537,73.0
+MP04,Ujjain,Madhya Pradesh,source file,True,23.183491,75.767473,496.0,0.4,0.073705,0.4,2017-11-22,2024-12-31,2418,129.0
+HR08,Gurugram,Haryana,source file,True,28.488447,77.091247,244.0,0.7,0.0,0.8,2017-11-22,2024-12-31,2530,111.0
+GJ07,MPPCB,Gujarat,source file,True,23.075123,69.603,130.0,0.3,0.578149,0.6,2018-01-03,2024-12-31,2422,110.0
+MP05,Dewas,Madhya Pradesh,source file,True,22.972868,76.052631,543.0,0.5,0.064819,0.2,2017-11-22,2024-12-31,2450,106.0
+UP05,Lucknow,Uttar Pradesh,source file,True,26.874399,81.080741,123.0,0.3,0.0,0.95,2017-12-09,2019-08-16,485,178.0
+AP01,Amaravati,Andhra Pradesh,source file,True,16.514,80.516,22.0,0.4,0.407352,0.8,2017-11-25,2024-12-31,2315,66.0
+OR01,Talcher,Odisha,source file,True,20.94927,85.23354,79.0,0.3,0.480831,0.6,2018-01-11,2024-12-31,2090,115.0
+UP06,Lucknow,Uttar Pradesh,source file,True,26.839797,80.940076,121.0,0.3,0.0,0.95,2017-12-08,2024-12-31,1701,103.0
+WB04,Howrah,West Bengal,source file,True,22.568257,88.305743,8.0,0.4,0.616182,0.9,2018-01-20,2024-12-31,2453,82.0
+WB05,Asansol,West Bengal,source file,True,23.684773,86.953402,125.0,0.3,0.430862,0.6,2018-02-02,2024-12-31,2335,113.0
+UN23,Unknown city (WBPCB network),West Bengal,pollution board name,False,,,,,,,2018-02-07,2024-12-31,2459,76.0
+DL14,Delhi,Delhi,source file,True,28.6885171,77.1739339,219.0,0.7,0.0,0.9,2018-02-01,2024-12-31,2464,191.0
+DL15,Delhi,Delhi,source file,True,28.5000822,77.26751472,249.0,0.6,0.0,0.6,2018-02-01,2024-12-31,2475,176.0
+DL16,Dwarka,Delhi,source file,True,28.602684,77.0432335,220.0,0.7,0.0,0.8,2018-02-01,2024-12-31,2492,224.0
+DL17,Delhi,Delhi,source file,True,28.7301654,77.1679057,210.0,0.7,0.0,0.9,2018-02-01,2024-12-31,2461,245.0
+DL18,Delhi,Delhi,source file,True,28.58337705,77.2335404,211.0,0.7,0.0,0.8,2018-02-01,2024-12-31,2440,172.0
+DL19,New Delhi,Delhi,source file,True,28.6126342,77.23733038,215.0,0.7,0.0,0.8,2018-02-02,2024-12-31,2473,174.0
+DL20,Delhi,Delhi,source file,True,28.8464766,77.0856631,224.0,0.7,0.0,0.8,2018-02-02,2024-12-31,2388,208.0
+DL21,Delhi,Delhi,source file,True,28.612304,76.9823908,220.0,0.7,0.0,0.8,2018-02-02,2024-12-31,2389,168.0
+DL22,Delhi,Delhi,source file,True,28.5273409,77.2794327,218.0,0.6,0.0,0.6,2018-02-02,2024-12-31,2470,180.0
+DL23,Delhi,Delhi,source file,True,28.5685108,77.2513847,216.0,0.7,0.0,0.8,2018-02-02,2024-12-31,2495,196.0
+DL24,Delhi,Delhi,source file,True,28.7162092,77.1170743,218.0,0.7,0.0,0.9,2018-02-02,2024-12-31,2484,215.0
+DL25,Delhi,Delhi,source file,True,28.6115923,77.2905644,206.0,0.7,0.0,0.8,2018-02-02,2024-12-31,2474,181.0
+DL26,Delhi,Delhi,source file,True,28.7199257,77.2481823,208.0,0.7,0.0,0.8,2018-02-02,2024-12-31,2428,197.0
+DL27,Delhi,Delhi,source file,True,28.6800843,77.17022124,217.0,0.7,0.0,0.9,2018-02-02,2024-12-31,2448,219.5
+DL28,Delhi,Delhi,source file,True,28.6691641,77.31226695,208.0,0.7,0.0,0.8,2018-02-02,2024-12-31,2423,200.0
+UP07,Ghaziabad,Uttar Pradesh,source file,True,28.686014,77.432251,215.0,0.6,0.0,0.6,2017-04-20,2024-12-31,2593,196.0
+PB05,Kalal Majra,Punjab,source file,True,30.742172,76.202811,269.0,0.8,0.0,0.5,2018-04-17,2024-12-31,2384,91.0
+HR09,Gurugram,Haryana,source file,True,28.395105,77.065276,231.0,0.6,0.0,0.6,2017-01-01,2024-12-31,2410,177.0
+UN24,Unknown city (UPPCB network),Uttar Pradesh,pollution board name,False,,,,,,,2017-05-01,2024-12-31,2438,184.0
+UP08,Greater Noida,Uttar Pradesh,source file,True,28.456924,77.500183,197.0,0.5,0.0,0.8,2018-05-26,2024-12-31,2202,186.0
+UN25,Unknown city (UPPCB network),Uttar Pradesh,pollution board name,False,,,,,,,2018-05-22,2024-12-31,2300,160.5
+RJ08,Bharatpur,Rajasthan,source file,True,27.229468,77.495924,183.0,0.2,0.0,0.95,2018-06-26,2024-12-31,2061,168.0
+KA07,Tamaka,Karnataka,source file,True,13.128927,78.160138,832.0,0.6,0.582806,0.4,2018-06-20,2024-12-31,1121,62.0
+KA08,Bangalore,Karnataka,source file,True,12.957915,77.543254,843.0,0.5,0.645904,0.2,2018-06-30,2024-12-31,2155,81.0
+KA09,Bangalore,Karnataka,source file,True,12.971187,77.604675,910.0,0.5,0.639978,0.2,2018-07-03,2024-12-31,2057,64.0
+UN26,Unknown city (KSPCB network),Karnataka,pollution board name,False,,,,,,,2018-07-04,2024-12-31,2205,62.0
+UN27,Unknown city (KSPCB network),Karnataka,pollution board name,False,,,,,,,2018-07-03,2024-12-31,2063,76.0
+KA10,Chikkaballapur,Karnataka,source file,True,13.352219,77.72517,924.0,0.6,0.602632,0.4,2018-07-04,2024-12-31,2176,60.0
+UN28,Unknown city (KSPCB network),Karnataka,pollution board name,False,,,,,,,2018-06-30,2024-12-31,2105,89.0
+DL29,Delhi,Delhi,source file,True,28.79966,77.0328847,228.0,0.7,0.0,0.8,2018-07-05,2024-12-31,2329,238.0
+DL30,Delhi,Delhi,source file,True,28.6819261,77.0308105,218.0,0.7,0.0,0.9,2018-07-04,2024-12-31,2291,260.0
+DL31,Delhi,Delhi,source file,True,28.5396291,77.2000301,231.0,0.7,0.0,0.8,2018-07-04,2024-12-31,2334,159.0
+DL32,New Delhi,Delhi,source file,True,28.63629965,77.15764441,228.0,0.7,0.0,0.9,2018-07-04,2024-12-31,2242,182.0
+AP02,Kallepalle,Andhra Pradesh,source file,True,18.2720529,83.9056074,12.0,0.4,0.560573,0.8,2018-07-26,2022-01-30,1080,200.0
+UN29,Unknown city (BSPCB network),Bihar,pollution board name,False,,,,,,,2015-06-02,2024-12-31,2536,176.0
+BR03,Muzaffarpur,Bihar,source file,True,26.122593,85.390553,59.0,0.2,0.141103,0.95,2015-09-19,2024-12-31,2669,168.0
+BR04,BSPCB,Bihar,source file,True,24.787316,84.987859,120.0,0.2,0.198169,0.95,2016-01-01,2024-12-31,2575,131.0
+UN30,Unknown city (HSPCB network),Haryana,pollution board name,False,,,,,,,2017-01-01,2024-12-31,2623,89.0
+KA11,Bangalore,Karnataka,source file,True,13.012008,77.655502,925.0,0.5,0.632847,0.2,2009-02-06,2022-08-27,2081,71.0
+UN31,Unknown city (KSPCB network),Karnataka,pollution board name,False,,,,,,,2016-01-01,2024-12-31,2008,49.0
+TG01,Hyderabad,Telangana,source file,True,17.514887,78.506812,582.0,0.6,0.242041,0.4,2017-03-01,2024-12-31,2537,101.0
+TG02,Hyderabad,Telangana,source file,True,17.534818,78.264553,540.0,0.6,0.260469,0.4,2017-03-01,2024-12-31,2701,87.0
+KL07,Thiruvananthapuram,Kerala,source file,True,8.505766,76.94749,26.0,0.3,0.980792,0.6,2017-09-22,2024-12-31,2463,57.0
+UN32,Chandigarh,Chandigarh,city name,True,30.716806,76.835332,349.0,0.8,0.0,0.5,2017-08-11,2024-12-31,2416,127.0
+AP03,Guntur,Andhra Pradesh,source file,True,16.309285,80.444941,35.0,0.4,0.415995,0.9,2017-05-01,2019-10-27,618,72.0
+AP04,Tadepalle,Andhra Pradesh,source file,True,16.481898,80.611395,22.0,0.4,0.417437,0.8,2016-06-24,2016-12-31,165,101.0
+AP05,Visakhapatnam,Andhra Pradesh,source file,True,17.710089,83.313889,29.0,0.4,0.55186,0.8,2016-07-07,2024-12-31,2601,103.0
+TG03,Hyderabad,Telangana,source file,True,17.351921,78.401592,513.0,0.6,0.262102,0.4,2017-07-01,2024-12-31,2506,81.0
+UN33,Unknown city (HSPCB network),Haryana,pollution board name,False,,,,,,,2010-08-26,2024-11-19,2776,187.0
+UP09,Chauhan Colony,Uttar Pradesh,source file,True,25.075788,80.90176,215.0,0.3,0.0,0.95,2017-01-01,2024-12-31,976,106.5
+UP10,Gwari,Uttar Pradesh,source file,True,26.85258625,80.9961223,120.0,0.3,0.0,0.95,2009-02-09,2024-12-31,2150,132.0
+UP11,Varanasi,Uttar Pradesh,source file,True,25.32773,82.995959,78.0,0.3,0.001771,0.95,2010-09-19,2024-12-31,3480,123.0
+OR02,Ghusuria,Odisha,source file,True,21.755257,86.775116,23.0,0.3,0.549404,0.6,2016-06-27,2024-12-31,2677,103.0
+TG04,Hyderabad,Telangana,source file,True,17.377136,78.498031,494.0,0.5,0.252457,0.6,2016-09-02,2024-12-31,2498,101.0
+UP12,Kanpur,Uttar Pradesh,source file,True,26.471376,80.291087,132.0,0.2,0.0,0.95,2010-09-20,2024-12-31,3537,135.0
+TG05,Hyderabad,Telangana,source file,True,17.456811,78.441839,553.0,0.6,0.251457,0.4,2010-11-09,2024-12-31,3028,82.0
+WB06,Kolkata,West Bengal,source file,True,22.62708,88.380746,7.0,0.4,0.618254,0.95,2016-08-20,2024-12-31,2360,103.0
+TG06,Hyderabad,Telangana,source file,True,17.354222,78.454682,505.0,0.6,0.257622,0.4,2015-09-07,2024-12-31,2869,104.0
+UN34,Unknown city (WBPCB network),West Bengal,pollution board name,False,,,,,,,2016-01-01,2024-12-31,1136,74.0
+DL33,Delhi,Delhi,source file,True,28.6466157,77.3155317,206.0,0.7,0.0,0.8,2012-07-24,2024-12-30,3162,308.0
+MH19,Mira-Bhayandar,Maharashtra,source file,True,19.311501,72.858885,4.0,0.3,0.577341,0.6,2016-01-01,2024-12-31,3011,123.0
+GJ08,Ahmedabad,Gujarat,source file,True,23.012369,72.561743,48.0,0.3,0.344496,0.6,2010-10-11,2024-12-31,2923,121.0
+WB07,Kolkata,West Bengal,source file,True,22.544815,88.342764,11.0,0.4,0.620768,0.95,2016-01-15,2024-12-31,2712,88.0
+DL34,Delhi,Delhi,source file,True,28.64711,77.316222,206.0,0.7,0.0,0.8,2018-10-06,2024-12-31,2064,133.0
+DL35,Delhi,Delhi,source file,True,28.7973118,77.138667,215.0,0.7,0.0,0.8,2018-11-12,2024-12-31,2152,189.0
+UN35,Unknown city (HSPCB network),Haryana,pollution board name,False,,,,,,,2019-01-08,2024-12-20,1913,130.0
+UN36,Unknown city (HSPCB network),Haryana,pollution board name,False,,,,,,,2019-01-08,2024-12-23,2086,106.5
+UP13,Meerut,Uttar Pradesh,source file,True,28.955223,77.735563,227.0,0.6,0.0,0.5,2019-01-10,2024-12-16,2021,113.0
+UN37,Unknown city (HSPCB network),Haryana,pollution board name,False,,,,,,,2019-01-21,2024-12-18,2056,148.0
+AS03,Guwahati,Assam,source file,True,26.174722,91.774975,55.0,0.3,0.598679,0.6,2019-02-17,2024-12-31,2037,90.0
+DL36,Delhi,Delhi,source file,True,28.527775,77.188664,241.0,0.7,0.0,0.8,2019-02-28,2024-12-31,2068,173.0
+UP14,Ghaziabad,Uttar Pradesh,source file,True,28.633667,77.369259,201.0,0.6,0.0,0.6,2019-02-28,2024-12-31,2060,171.0
+UP15,Ghaziabad,Uttar Pradesh,source file,True,28.75153,77.288,221.0,0.7,0.0,0.8,2019-02-28,2024-12-31,1966,213.0
+TN11,Chennai,Tamil Nadu,source file,True,13.125578,80.272885,5.0,0.4,0.62959,0.8,2019-03-30,2024-12-31,1153,87.0
+TN12,Coimbatore,Tamil Nadu,source file,True,10.966116,76.96363,401.0,0.5,0.83785,0.6,2019-06-13,2024-12-31,1100,66.0
+WB08,Howrah,West Bengal,source file,True,22.631302,88.350583,8.0,0.4,0.615521,0.95,2019-05-08,2024-12-31,1981,87.0
+UN38,Unknown city (MPCB network),Maharashtra,pollution board name,False,,,,,,,2019-06-04,2024-12-31,1649,93.0
+MH20,Navi Mumbai,Maharashtra,source file,True,19.035712,73.016422,14.0,0.4,0.583867,0.8,2019-06-04,2024-12-31,1731,115.0
+MH21,Mumbai,Maharashtra,source file,True,18.95389,72.839337,11.0,0.3,0.603992,0.6,2019-06-07,2024-12-31,1777,111.0
+KL08,Eloor,Kerala,source file,True,10.06886825,76.30621343,17.0,0.4,0.957347,0.8,2019-05-24,2024-12-31,1648,63.0
+MH22,Mumbai,Maharashtra,source file,True,19.103355,72.838922,11.0,0.3,0.593634,0.6,2019-06-04,2024-12-31,1758,102.0
+MH23,Mumbai,Maharashtra,source file,True,19.099516,72.876032,13.0,0.3,0.590893,0.6,2019-06-07,2024-12-29,1918,104.0
+UN39,Haldwani,Uttarakhand,city name,True,29.228267,79.521882,451.0,0.6,0.0,0.5,2019-06-25,2024-12-31,1565,164.0
+KL09,WBPCB,Kerala,source file,True,10.525123,76.042371,5.0,0.4,0.945008,0.8,2019-06-01,2024-12-31,1944,77.5
+WB09,Kolkata,West Bengal,source file,True,22.496269,88.367531,10.0,0.4,0.626188,0.9,2019-06-04,2024-12-31,1941,73.0
+MH24,Mumbai,Maharashtra,source file,True,19.116218,72.91117,56.0,0.3,0.586857,0.6,2019-06-05,2024-12-31,1908,78.0
+MH25,Mumbai,Maharashtra,source file,True,19.227571,72.863855,27.0,0.3,0.582713,0.6,2019-06-13,2024-12-31,1762,67.0
+MH26,Navi Mumbai,Maharashtra,source file,True,19.112675,73.009176,7.0,0.4,0.579056,0.8,2019-06-20,2024-12-31,1711,112.0
+UN40,Unknown city (MPCB network),Maharashtra,pollution board name,False,,,,,,,2019-06-12,2024-12-30,1819,87.0
+MH27,Kalyan,Maharashtra,source file,True,19.247649,73.13209,11.0,0.4,0.55962,0.8,2019-06-21,2024-12-31,1653,113.0
+MH28,Mumbai,Maharashtra,source file,True,19.046521,72.863283,9.0,0.3,0.59564,0.6,2019-06-21,2024-12-31,1910,95.0
+MH29,Mumbai,Maharashtra,source file,True,18.913541,72.816588,1.0,0.3,0.608649,0.6,2019-06-25,2024-12-31,1755,82.0
+UP16,Greater Noida,Uttar Pradesh,source file,True,28.456924,77.500183,197.0,0.5,0.0,0.8,2019-06-25,2024-12-31,1988,194.0
+TG07,Srsp Urban,Telangana,source file,True,18.968627,78.353224,320.0,0.5,0.15282,0.6,2019-07-20,2024-12-31,1424,43.0
+KA12,Mysore,Karnataka,source file,True,12.317074,76.638276,780.0,0.7,0.767045,0.8,2019-07-20,2024-12-31,1794,56.0
+WB10,Kolkata,West Bengal,source file,True,22.507222,88.345494,11.0,0.4,0.623669,0.9,2019-08-07,2024-12-31,1929,73.0
+UN43,Chandigarh,Chandigarh,city name,True,30.722933,76.768612,336.0,0.8,0.0,0.5,2021-08-07,2024-12-31,1178,137.0
+UP17,Lucknow,Uttar Pradesh,source file,True,26.853881,81.001787,118.0,0.3,0.0,0.95,2019-08-22,2024-12-31,1849,97.0
+WB11,Kolkata,West Bengal,source file,True,22.59126,88.390964,8.0,0.4,0.621523,0.95,2019-08-22,2024-12-30,1879,83.0
+UN44,Shillong,Meghalaya,city name,True,25.5760446,91.8825282,1487.0,0.6,0.663422,0.2,2019-08-28,2024-12-20,1394,36.0
+WB12,Kolkata,West Bengal,source file,True,22.531585,88.365829,12.0,0.4,0.623527,0.95,2019-08-31,2024-12-31,1895,87.0
+MP06,Bhoj Nagar,Madhya Pradesh,source file,True,23.105366,77.196715,529.0,0.5,0.0,0.2,2019-09-18,2024-12-31,1886,115.0
+MP07,Indore,Madhya Pradesh,source file,True,22.71821,75.89183,555.0,0.5,0.095232,0.3,2019-09-18,2024-12-31,1901,112.0
+UN45,Unknown city (MPPCB network),Madhya Pradesh,pollution board name,False,,,,,,,2019-09-18,2024-12-31,1882,115.0
+RJ09,Jodhpur,Rajasthan,source file,True,26.281286,73.014644,245.0,0.4,0.087707,0.4,2019-09-20,2024-12-31,1859,123.0
+MH30,Gokulnagar,Maharashtra,source file,True,20.171601,79.979252,222.0,0.5,0.107199,0.6,2019-09-21,2024-12-31,1637,66.0
+KA13,Bangalore,Karnataka,source file,True,12.912895,77.520595,829.0,0.5,0.651087,0.2,2019-09-17,2024-12-31,1770,53.0
+UP18,Meerut,Uttar Pradesh,source file,True,29.053559,77.711551,231.0,0.6,0.0,0.5,2019-10-10,2024-12-31,1762,165.0
+UP19,Meerut,Uttar Pradesh,source file,True,28.981529,77.717985,228.0,0.6,0.0,0.5,2019-10-10,2024-12-31,1816,155.0
+BR05,Muradpur,Bihar,source file,True,25.54117,85.0235,59.0,0.2,0.150461,0.95,2019-12-25,2024-12-31,1750,166.0
+BR06,Patna,Bihar,source file,True,25.619892,85.097018,54.0,0.2,0.151057,0.95,2019-12-25,2024-12-31,1802,151.0
+BR07,Patna,Bihar,source file,True,25.619273,85.10641,55.0,0.2,0.151845,0.95,2019-12-25,2024-12-31,1746,156.5
+UN46,Unknown city (KSPCB network),Karnataka,pollution board name,False,,,,,,,2020-01-04,2024-12-31,1713,46.0
+KA14,Bangalore,Karnataka,source file,True,12.967659,77.523862,884.0,0.5,0.646865,0.2,2020-01-04,2024-12-31,1570,49.0
+BR08,Nagara,Bihar,source file,True,25.416145,87.112239,39.0,0.2,0.32605,0.95,2020-01-16,2024-12-31,1505,57.0
+KA15,Bijapur,Karnataka,source file,True,16.831387,75.713075,605.0,0.6,0.519549,0.4,2020-01-04,2024-12-31,1615,49.0
+MP08,Gwalior,Madhya Pradesh,source file,True,26.210445,78.203788,212.0,0.3,0.0,0.95,2020-01-23,2024-12-31,1747,121.0
+KL10,Kannur,Kerala,source file,True,11.8679682,75.3707521,10.0,0.4,0.904148,0.8,2020-02-04,2024-12-31,1461,66.0
+KL11,Thiruvananthapuram,Kerala,source file,True,8.559286,76.8841507,46.0,0.3,0.976537,0.6,2020-02-14,2024-12-31,1510,60.0
+KL12,Kollam,Kerala,source file,True,8.8872399,76.5908768,16.0,0.3,0.97654,0.6,2020-02-18,2024-12-31,1405,81.0
+AP06,Vegeswarapuram,Andhra Pradesh,source file,True,17.115589,81.670742,27.0,0.5,0.459535,0.95,2020-03-04,2024-12-13,1637,136.0
+BR09,Khagaul,Bihar,source file,True,25.585477,85.044337,60.0,0.2,0.149174,0.95,2020-02-28,2024-12-31,1654,149.5
+AP07,Kesavarao Peta,Andhra Pradesh,source file,True,18.299083,83.884387,14.0,0.4,0.55693,0.8,2020-02-27,2024-12-31,1674,132.0
+BR10,Kusdihra,Bihar,source file,True,24.756252,84.979142,123.0,0.2,0.199541,0.95,2020-02-27,2024-12-31,1712,78.0
+PB06,Bathinda,Punjab,source file,True,30.203453,74.947624,209.0,0.8,0.0,0.3,2020-03-04,2024-12-31,1579,149.0
+HR10,Faridabad,Haryana,source file,True,28.377372,77.309472,205.0,0.6,0.0,0.6,2020-03-06,2024-12-31,1476,182.0
+UN47,Unknown city (HSPCB network),Haryana,pollution board name,False,,,,,,,2020-03-05,2024-12-31,1389,158.0
+UN48,Unknown city (HSPCB network),Haryana,pollution board name,False,,,,,,,2020-03-04,2024-12-31,1363,200.0
+HR11,HSPCB,Haryana,source file,True,28.351136,77.064459,227.0,0.6,0.0,0.6,2020-03-06,2024-12-31,1697,173.0
+UN49,Unknown city (HSPCB network),Haryana,pollution board name,False,,,,,,,2020-03-06,2024-12-31,1709,213.0
+UN50,Aizawl,Mizoram,city name,True,23.7433532,92.7382756,965.0,0.5,0.883413,0.2,2020-03-11,2024-12-31,1510,32.0
+TN13,Gummudipoondi,Tamil Nadu,source file,True,13.40765,80.10879,21.0,0.4,0.595623,0.8,2021-01-06,2024-12-31,1070,91.0
+BR11,Patna,Bihar,source file,True,25.622046,85.126717,57.0,0.2,0.15327,0.95,2020-08-25,2024-12-31,1542,146.0
+UN51,Agartala,Tripura,city name,True,23.8638223,91.2854433,38.0,0.3,0.764923,0.6,2020-11-09,2023-04-04,793,89.0
+KL13,Thrissur,Kerala,source file,True,10.5445159,76.22120726,7.0,0.4,0.930106,0.8,2020-10-13,2024-12-31,1204,64.0
+KA16,Madikeri,Karnataka,source file,True,12.418882,75.732377,1140.0,0.8,0.83434,0.8,2020-11-09,2024-12-31,1455,40.0
+MH31,Mumbai,Maharashtra,source file,True,19.067115,72.8657245,3.0,0.3,0.594005,0.6,2020-11-11,2023-12-28,906,152.0
+DL37,Delhi,Delhi,source file,True,28.6559834,77.2321937,224.0,0.7,0.0,0.8,2020-11-14,2024-12-31,927,224.0
+MH32,Mumbai,Maharashtra,source file,True,18.9697337,72.8406201,19.0,0.3,0.602804,0.6,2020-11-11,2024-12-31,1241,124.0
+MH33,Mumbai,Maharashtra,source file,True,19.0475502,72.9051895,20.0,0.3,0.592122,0.6,2020-11-14,2024-12-31,1197,111.0
+MH34,Mumbai,Maharashtra,source file,True,19.144236,72.937971,7.0,0.3,0.582707,0.6,2020-12-17,2024-12-31,1224,99.5
+MH35,Mumbai,Maharashtra,source file,True,18.9074266,72.8083029,12.0,0.3,0.609753,0.6,2020-11-14,2024-12-31,1190,118.5
+MH36,Mumbai,Maharashtra,source file,True,19.1119069,72.8682423,21.0,0.3,0.590653,0.6,2020-12-09,2024-12-31,1085,109.0
+MH37,Navi Mumbai,Maharashtra,source file,True,19.007865,73.016347,4.0,0.4,0.585879,0.8,2020-11-19,2024-11-08,1136,109.0
+MH38,Mumbai,Maharashtra,source file,True,19.1840129,72.8412155,15.0,0.3,0.587674,0.6,2020-11-14,2024-12-31,1203,111.0
+MH39,Mumbai,Maharashtra,source file,True,19.0007873,72.8162918,12.0,0.3,0.602674,0.6,2021-01-13,2024-12-31,1110,102.0
+MH40,Mumbai,Maharashtra,source file,True,19.21109,72.864511,15.0,0.3,0.583857,0.6,2020-12-17,2024-12-31,1305,101.0
+MH41,Mumbai,Maharashtra,source file,True,19.180818,72.945317,37.0,0.3,0.579532,0.6,2020-12-17,2024-12-31,1232,93.0
+UN52,Unknown city (KSPCB network),Karnataka,pollution board name,False,,,,,,,2020-12-17,2024-12-31,1016,104.0
+KA17,Shivanadna Nagar,Karnataka,source file,True,15.059956,76.173726,529.0,0.6,0.607858,0.4,2020-12-20,2024-12-31,1196,70.0
+KA18,Nagaramaduvu,Karnataka,source file,True,15.019631,75.637882,550.0,0.6,0.654891,0.4,2021-01-02,2024-12-31,1113,53.0
+KA19,Shivaji Nagar,Karnataka,source file,True,14.725686,75.317298,579.0,0.7,0.702284,0.1,2022-04-12,2024-12-31,763,58.0
+KA20,Mangalore,Karnataka,source file,True,12.877853,74.850246,33.0,0.5,0.873821,0.5,2021-01-02,2024-12-31,1270,62.0
+KA21,KSPCB,Karnataka,source file,True,14.345102,75.907225,578.0,0.6,0.681113,0.4,2021-01-13,2024-12-31,1142,50.0
+UN53,Unknown city (PPCC network),Puducherry,pollution board name,True,10.943987,79.796105,2.0,0.4,0.78463,0.95,2021-01-13,2024-12-31,1399,58.0
+UN54,Unknown city (KSPCB network),Karnataka,pollution board name,False,,,,,,,2022-08-04,2024-12-31,779,58.0
+OR03,Kapileswarpur,Odisha,source file,True,19.794651,85.641075,14.0,0.3,0.594563,0.6,2021-02-11,2024-12-31,602,73.0
+UN55,Naharlagun,Arunachal Pradesh,city name,True,27.104351,93.695268,157.0,0.3,0.528023,0.6,2021-03-27,2024-12-25,512,48.0
+UN56,Unknown city (KSPCB network),Karnataka,pollution board name,False,,,,,,,2021-03-26,2024-12-31,980,63.0
+GJ09,Ahmedabad,Gujarat,source file,True,23.072659,72.610542,63.0,0.3,0.336426,0.6,2021-06-17,2024-12-31,1025,103.0
+GJ10,Pratapnagar,Gujarat,source file,True,23.021813,72.6220922,53.0,0.3,0.338981,0.6,2021-06-05,2024-12-31,943,100.0
+GJ11,Ahmedabad,Gujarat,source file,True,23.021623,72.576928,46.0,0.3,0.342638,0.6,2021-07-01,2024-12-31,839,129.0
+GJ12,Chandkheda,Gujarat,source file,True,23.1100643,72.5811205,60.0,0.3,0.336191,0.6,2021-06-05,2024-12-31,999,97.0
+GJ13,Ahmedabad,Gujarat,source file,True,23.0215374,72.5800568,54.0,0.3,0.342392,0.6,2021-06-17,2024-12-31,826,112.5
+GJ14,Ahmedabad,Gujarat,source file,True,23.0215374,72.5800568,54.0,0.3,0.342392,0.6,2021-06-17,2024-12-31,981,95.0
+GJ15,Ahmedabad,Gujarat,source file,True,23.0759129,72.63051649,56.0,0.3,0.334597,0.6,2021-06-17,2024-12-31,923,102.0
+GJ16,Lekawada,Gujarat,source file,True,23.263173,72.694441,81.0,0.3,0.316588,0.6,2021-06-17,2024-12-31,842,124.5
+GJ17,GIFT City,Gujarat,source file,True,23.16290525,72.68869497,66.0,0.3,0.32393,0.6,2021-06-18,2024-12-30,896,89.0
+DL38,Delhi,Delhi,source file,True,28.60889,77.214795,216.0,0.7,0.0,0.8,2021-06-04,2024-12-31,1222,83.0
+UP20,Lucknow,Uttar Pradesh,source file,True,26.848711,80.974461,112.0,0.3,0.0,0.95,2021-06-03,2024-12-31,1283,99.0
+MP09,Jhunsi,Madhya Pradesh,source file,True,24.75063,81.6587,329.0,0.3,0.0,0.95,2021-06-03,2024-12-31,1250,102.0
+UP21,UPPCB,Uttar Pradesh,source file,True,24.225992,83.005798,195.0,0.2,0.07626,0.95,2021-07-13,2024-12-31,1213,91.0
+UP22,Agra,Uttar Pradesh,source file,True,27.189062,78.010888,176.0,0.2,0.0,0.95,2021-06-20,2024-12-31,1233,88.0
+UN57,Unknown city (UPPCB network),Uttar Pradesh,pollution board name,False,,,,,,,2021-06-05,2024-12-31,1258,74.0
+MP10,Bhopal,Madhya Pradesh,source file,True,23.170481,77.42056,480.0,0.4,0.0,0.4,2021-06-12,2024-12-31,1278,82.0
+UP23,Varanasi,Uttar Pradesh,source file,True,25.266872,82.993827,84.0,0.3,0.005609,0.95,2021-06-22,2024-12-31,1250,56.0
+UP24,Varanasi,Uttar Pradesh,source file,True,25.30395,82.990059,85.0,0.3,0.002859,0.95,2021-06-22,2024-12-31,1263,80.0
+UP25,Gorakhpur,Uttar Pradesh,source file,True,26.730453,83.434726,83.0,0.2,0.0,0.95,2021-07-01,2024-12-31,1217,89.0
+UP26,UPPCB,Uttar Pradesh,source file,True,26.506522,80.251938,133.0,0.2,0.0,0.95,2021-07-10,2024-12-31,1240,107.0
+BR12,Ratanpur,Bihar,source file,True,26.448734,86.912427,79.0,0.2,0.240908,0.95,2021-07-08,2024-12-31,1177,78.0
+BR13,Siripur,Bihar,source file,True,26.757417,84.63328,83.0,0.2,0.038454,0.95,2021-07-18,2024-12-31,857,145.0
+UN58,Unknown city (BSPCB network),Bihar,pollution board name,False,,,,,,,2021-07-18,2023-01-13,423,179.0
+OR04,Gandakipur,Odisha,source file,True,20.287431,86.559177,4.0,0.3,0.634249,0.6,2021-11-13,2024-12-31,1003,132.0
+UN59,Unknown city (BSPCB network),Bihar,pollution board name,False,,,,,,,2021-07-24,2024-12-31,1009,193.0
+UP27,Nagla Bhau,Uttar Pradesh,source file,True,27.096763,78.341763,157.0,0.2,0.0,0.95,2021-07-18,2024-12-31,1146,83.5
+BR14,Patna,Bihar,source file,True,25.621856,85.097179,55.0,0.2,0.150937,0.95,2021-07-23,2024-12-31,966,125.0
+UP28,Garhi Rohta,Uttar Pradesh,source file,True,27.088448,78.014354,172.0,0.2,0.0,0.95,2021-07-27,2024-12-31,918,66.0
+DL39,Delhi,Delhi,source file,True,28.640076,77.271782,208.0,0.7,0.0,0.8,2021-08-03,2024-12-31,1202,113.0
+UP29,UPPCB,Uttar Pradesh,source file,True,26.777242,82.136131,108.0,0.2,0.0,0.95,2021-07-27,2024-12-31,1209,96.0
+RJ10,Dada,Rajasthan,source file,True,27.460711,76.686779,254.0,0.3,0.0,0.95,2021-11-13,2024-12-31,972,121.5
+BR15,Rajgir,Bihar,source file,True,25.0277,,83.0,0.2,0.216801,0.95,2021-11-24,2024-12-31,902,120.0
+KL14,Ernakulam,Kerala,source file,True,9.991205,76.288438,9.0,0.4,0.964875,0.8,2021-11-13,2024-12-31,994,164.5
+UN60,Chandigarh,Chandigarh,city name,True,30.722933,76.768612,336.0,0.8,0.0,0.5,2019-08-09,2024-12-31,1927,101.0
+UP30,Kanpur,Uttar Pradesh,source file,True,26.426415,80.330516,127.0,0.2,0.0,0.95,2021-09-04,2024-12-31,1164,111.5
+UP31,Agra,Uttar Pradesh,source file,True,27.174515,78.026978,158.0,0.2,0.0,0.95,2021-09-08,2024-12-31,1126,91.0
+UN61,Unknown city (NTPC),Unassigned,not recoverable,False,,,,,,,2021-09-23,2024-12-31,1065,85.0
+TN14,Nagercoil,Tamil Nadu,source file,True,8.17886,77.427289,56.0,0.25,0.991539,0.9,2021-11-11,2024-12-31,1086,111.0
+KL15,BSPCB,Kerala,source file,True,11.822652,76.089849,713.0,0.6,0.848009,0.4,2021-12-17,2024-12-31,947,131.0
+UP32,Basti,Uttar Pradesh,source file,True,26.796713,82.741601,93.0,0.2,0.0,0.95,2021-12-17,2024-12-31,919,151.0
+UN62,Unknown city (BSPCB network),Bihar,pollution board name,False,,,,,,,2021-11-23,2024-12-31,1033,175.0
+UN63,Unknown city (BSPCB network),Bihar,pollution board name,False,,,,,,,2021-11-23,2024-12-31,1068,142.5
+MH42,Aurangabad,Maharashtra,source file,True,19.863259,75.358679,598.0,0.6,0.335263,0.4,2022-03-24,2024-12-31,793,125.0
+BR16,Shanti Nagar,Bihar,source file,True,25.645273,84.88569,61.0,0.2,0.132462,0.95,2021-11-23,2024-12-31,1016,180.5
+BR17,Katihar,Bihar,source file,True,25.527572,87.572022,33.0,0.2,0.355171,0.95,2021-11-23,2024-12-31,996,148.0
+UN64,Palampur,Himachal Pradesh,city name,True,32.110199,76.536747,1261.0,1.0,0.0,0.1,2021-11-23,2024-12-31,988,134.0
+BR18,Gaya,Bihar,source file,True,24.695262,84.982156,127.0,0.2,0.203832,0.95,2021-11-23,2024-12-31,1046,152.0
+UN65,Unknown city (BSPCB network),Bihar,pollution board name,False,,,,,,,2021-11-23,2024-12-31,968,137.0
+UN66,Unknown city (BSPCB network),Bihar,pollution board name,False,,,,,,,2021-12-02,2024-12-31,734,91.5
+BR19,Bhawantikthi,Bihar,source file,True,25.908268,86.72532,48.0,0.2,0.262074,0.95,2021-11-23,2024-12-31,925,165.0
+KL16,BSPCB,Kerala,source file,True,11.822652,76.089849,713.0,0.6,0.848009,0.4,2022-03-24,2024-12-31,842,142.0
+DL40,Delhi,Delhi,source file,True,28.642665,77.208939,223.0,0.7,0.0,0.8,2021-11-23,2024-12-31,862,169.0
+AP08,UPPCB,Andhra Pradesh,source file,True,15.933633,79.427763,145.0,0.4,0.35908,0.8,2021-12-11,2024-12-31,1070,101.0
+UN67,Unknown city (UPPCB network),Uttar Pradesh,pollution board name,False,,,,,,,2021-12-18,2024-12-31,1071,103.0
+KL17,Ayur Bethaniya Herbal Gardan Rd,Kerala,source file,True,10.626511,76.207297,30.0,0.4,0.924675,0.8,2022-01-19,2024-12-31,1013,112.0
+UN68,Chandigarh,Chandigarh,city name,True,30.722933,76.768612,336.0,0.8,0.0,0.5,2022-02-01,2024-12-31,1038,126.0
+UP33,Jhansi,Uttar Pradesh,source file,True,25.451243,78.569061,258.0,0.3,0.0,0.95,2022-02-05,2024-12-31,928,94.0
+UN69,Unknown city (UPPCB network),Uttar Pradesh,pollution board name,False,,,,,,,2022-02-16,2024-12-31,862,87.0
+DL41,Delhi,Delhi,source file,True,28.647023,77.169053,229.0,0.7,0.0,0.9,2022-03-11,2024-12-31,916,142.0
+UN70,Silvassa,Dadra & Nagar Haveli and Daman & Diu,city name,True,20.270555,73.010617,48.0,0.4,0.497819,0.8,2022-03-12,2024-12-31,968,141.0
+UN71,Gangtok,Sikkim,city name,True,27.328172,88.607549,1412.0,0.5,0.310433,0.6,2022-04-07,2024-12-31,782,53.0
+UN72,Imphal,Manipur,city name,True,24.7545772,93.92788825,779.0,0.5,0.782896,0.2,2022-04-20,2024-12-31,544,93.0
+UN73,Imphal,Manipur,city name,True,24.824569,93.942272,781.0,0.5,0.775005,0.2,2022-04-19,2024-12-31,668,89.0
+KL18,Stadium Jn.,Kerala,source file,True,10.034361,76.708711,34.0,0.4,0.926971,0.8,2022-04-19,2024-12-31,274,53.0
+UN74,Dehradun,Uttarakhand,city name,True,30.327552,78.035881,668.0,0.9,0.0,0.4,2022-04-23,2024-12-31,815,94.0
+TG08,Hyderabad,Telangana,source file,True,17.376504,78.494826,494.0,0.5,0.252763,0.6,2022-05-27,2024-12-31,815,70.0
+TG09,Hyderabad,Telangana,source file,True,17.495003,78.553582,551.0,0.6,0.23954,0.4,2022-05-27,2024-12-31,764,73.0
+WB13,Kandi,West Bengal,source file,True,23.955026,88.043863,23.0,0.3,0.499795,0.6,2022-05-27,2024-12-31,667,64.0
+TG10,Hyderabad,Telangana,source file,True,17.430007,78.456718,532.0,0.6,0.252081,0.4,2022-05-27,2024-12-31,670,75.0
+TG11,Hyderabad,Telangana,source file,True,17.451393,78.534086,537.0,0.6,0.244224,0.4,2022-05-27,2024-12-31,700,66.0
+TG12,Hyderabad,Telangana,source file,True,17.465647,78.438451,540.0,0.6,0.251123,0.4,2022-05-27,2024-12-31,790,75.0
+UP34,Bareilly,Uttar Pradesh,source file,True,28.369908,79.428483,179.0,0.5,0.0,0.7,2022-06-03,2024-12-31,883,77.0
+TG13,Hyderabad,Telangana,source file,True,17.51502,78.289698,542.0,0.6,0.259844,0.4,2022-06-03,2024-12-23,639,73.0
+DL42,Delhi,Delhi,source file,True,28.542916,77.310111,199.0,0.5,0.0,0.8,2022-06-03,2024-12-31,853,103.0
+TG14,Kokapet,Telangana,source file,True,17.392773,78.33707,534.0,0.6,0.264582,0.4,2022-06-03,2024-12-31,705,76.0
+TN15,TNPCB,Tamil Nadu,source file,True,12.875519,80.083447,46.0,0.4,0.631782,0.8,2022-08-13,2024-12-18,245,64.0
+TN16,Adaikalapuram,Tamil Nadu,source file,True,10.90942,79.018815,55.0,0.3,0.756897,0.6,2022-12-21,2024-12-24,600,42.0
+TN17,Chennai,Tamil Nadu,source file,True,13.141845,80.293137,10.0,0.4,0.630094,0.8,2022-08-27,2024-12-23,553,70.0
+UN75,Unknown city (TNPCB network),Tamil Nadu,pollution board name,False,,,,,,,2022-09-13,2024-12-31,281,51.0
+TN18,Tirunelveli,Tamil Nadu,source file,True,8.727789,77.696609,48.0,0.3,0.940144,0.6,2024-08-10,2024-12-26,125,30.0
+TN19,Thanjavur,Tamil Nadu,source file,True,10.783186,79.140316,58.0,0.3,0.775577,0.6,2024-10-09,2024-12-23,72,38.5
+TN20,Ranipet,Tamil Nadu,source file,True,12.956212,79.304407,191.0,0.4,0.56171,0.8,2022-08-09,2023-12-02,353,95.0
+UP35,Moradabad,Uttar Pradesh,source file,True,28.835925,78.776012,202.0,0.6,0.0,0.5,2022-06-23,2024-12-31,882,99.0
+TN21,Uchapatti,Tamil Nadu,source file,True,9.85663,78.005734,139.0,0.3,0.832332,0.6,2024-10-09,2024-12-30,76,45.5
+TN22,Velur,Tamil Nadu,source file,True,12.930627,79.138812,206.0,0.5,0.554582,0.6,2022-08-27,2024-12-24,315,61.0
+TN23,TNPCB,Tamil Nadu,source file,True,12.9579101,79.1448999,207.0,0.5,0.552057,0.6,2024-10-09,2024-12-24,46,56.0
+TN24,TNPCB,Tamil Nadu,source file,True,9.418545,77.583238,143.0,0.3,0.899023,0.6,2024-10-09,2024-12-26,62,53.0
+TN25,Chennai,Tamil Nadu,source file,True,13.066682,80.224741,12.0,0.4,0.629716,0.8,2022-08-09,2024-03-02,378,67.0
+UN76,Unknown city (TNPCB network),Tamil Nadu,pollution board name,False,,,,,,,2022-10-27,2024-12-31,350,50.0
+UP36,Sardar Nagar,Uttar Pradesh,source file,True,28.906604,78.874518,200.0,0.5,0.0,0.5,2022-06-21,2024-12-31,886,102.0
+TN26,Kudikadu,Tamil Nadu,source file,True,11.404399,79.193481,56.0,0.3,0.714833,0.6,2023-03-14,2024-12-30,427,71.0
+TN27,Salem,Tamil Nadu,source file,True,11.662773,78.169876,286.0,0.4,0.687807,0.5,2022-09-03,2024-12-31,373,72.0
+TN28,Coimbatore,Tamil Nadu,source file,True,11.032847,77.035439,404.0,0.4,0.827057,0.4,2022-09-07,2024-12-24,302,54.0
+MH43,Mumbai,Maharashtra,source file,True,18.931981,72.837757,11.0,0.3,0.605623,0.6,2022-08-27,2024-12-18,608,52.0
+UN77,Unknown city (TNPCB network),Tamil Nadu,pollution board name,False,,,,,,,2022-08-09,2024-12-30,772,43.0
+TN29,Chennai,Tamil Nadu,source file,True,13.029004,80.205609,10.0,0.4,0.630869,0.8,2023-03-17,2024-12-25,433,39.0
+TN30,Karur,Tamil Nadu,source file,True,10.95987,78.063842,129.0,0.3,0.747537,0.6,2024-10-09,2024-12-19,71,67.0
+UP37,Bareilly,Uttar Pradesh,source file,True,28.353493,79.413768,176.0,0.5,0.0,0.7,2022-08-11,2024-12-31,729,78.0
+TN31,Tiruchirappalli,Tamil Nadu,source file,True,10.79207,78.65291,76.0,0.3,0.756713,0.6,2023-12-24,2024-12-23,78,46.0
+UN78,Unknown city (APPCB network),Andhra Pradesh,pollution board name,False,,,,,,,2022-08-20,2024-12-31,706,68.0
+KL19,KSPCB,Kerala,source file,True,9.072102,76.733439,32.0,0.3,0.990327,0.6,2022-11-19,2024-12-31,606,97.0
+MP11,Bhopal,Madhya Pradesh,source file,True,23.233522,77.490091,474.0,0.4,0.0,0.4,2022-09-20,2024-12-31,794,111.0
+CG03,Raipur,Chhattisgarh,source file,True,21.242116,81.647096,298.0,0.4,0.169317,0.4,2022-10-22,2024-12-30,635,72.0
+CG04,Raipur,Chhattisgarh,source file,True,21.277836,81.674747,275.0,0.4,0.169152,0.4,2022-10-22,2024-12-31,603,109.0
+CG05,Raipur,Chhattisgarh,source file,True,21.260219,81.664535,283.0,0.4,0.169517,0.4,2022-10-22,2024-12-30,666,66.0
+UN79,Unknown city (CECB network),Chhattisgarh,pollution board name,False,,,,,,,2022-10-28,2024-12-31,647,73.0
+CG06,Rampur,Chhattisgarh,source file,True,22.52805,82.55808,339.0,0.4,0.155214,0.4,2022-10-22,2024-12-31,603,61.0
+CG07,Nagarda,Chhattisgarh,source file,True,22.096539,82.81891,269.0,0.4,0.205893,0.4,2022-10-27,2024-12-31,620,69.0
+AS04,Kathia Khunda No.1,Assam,source file,True,27.103915,95.165024,110.0,0.3,0.49567,0.7,2022-09-30,2024-12-31,795,51.0
+CG08,Bhilai,Chhattisgarh,source file,True,21.22887,81.40609,310.0,0.4,0.150661,0.4,2022-10-22,2024-12-31,700,83.0
+KL20,CECB,Kerala,source file,True,8.306407,77.082213,13.0,0.25,0.977633,0.9,2022-10-22,2024-12-31,720,62.0
+MP12,Maharaj Pur,Madhya Pradesh,source file,True,25.897754,78.239454,254.0,0.3,0.0,0.95,2022-10-27,2024-12-31,757,145.0
+UN80,Unknown city (MPPCB network),Madhya Pradesh,pollution board name,False,,,,,,,2022-10-28,2024-12-31,744,104.0
+GJ18,Surat,Gujarat,source file,True,21.165335,72.784419,10.0,0.4,0.45381,0.9,2022-11-04,2024-12-31,628,91.5
+AP09,APPCB,Andhra Pradesh,source file,True,13.205041,79.099694,314.0,0.5,0.527013,0.6,2022-11-22,2024-12-30,638,77.5
+UN81,Unknown city (APPCB network),Andhra Pradesh,pollution board name,False,,,,,,,2022-11-15,2024-12-31,502,70.0
+MP13,Gwalior,Madhya Pradesh,source file,True,26.204733,78.174188,212.0,0.3,0.0,0.95,2022-12-06,2024-12-31,728,161.0
+HR12,Bata,Haryana,source file,True,28.054995,77.416746,198.0,0.5,0.0,0.7,2022-11-24,2024-12-31,683,116.0
+UN82,Unknown city (PCBA network),Assam,pollution board name,False,,,,,,,2022-12-23,2024-12-29,640,314.0
+AP10,Vijayawada,Andhra Pradesh,source file,True,16.517339,80.629086,25.0,0.4,0.416443,0.8,2022-11-26,2024-12-31,717,114.0
+OR05,OSPCB,Odisha,source file,True,21.513483,85.664323,476.0,0.4,0.476414,0.4,2022-11-26,2024-12-31,684,100.0
+UN83,Palampur,Himachal Pradesh,city name,True,32.111694,76.536198,1270.0,1.0,0.0,0.1,2022-11-26,2024-12-31,682,104.0
+CG09,Tata,Chhattisgarh,source file,True,21.599926,82.922558,244.0,0.4,0.248364,0.4,2022-11-26,2024-12-31,707,151.0
+UN84,Unknown city (OSPCB network),Odisha,pollution board name,False,,,,,,,2022-11-26,2024-12-31,671,107.0
+OR06,Raghunathpali,Odisha,source file,True,21.824072,84.154534,223.0,0.4,0.332799,0.4,2022-11-27,2024-12-31,724,119.0
+OR07,Omc Plot,Odisha,source file,True,21.854126,85.11209,388.0,0.4,0.408285,0.4,2022-11-26,2024-12-31,741,111.0
+UP38,Barsua,Uttar Pradesh,source file,True,28.054011,79.03307,174.0,0.5,0.0,0.7,2022-11-26,2024-12-31,693,91.0
+KA22,Bangalore,Karnataka,source file,True,12.919067,77.494008,795.0,0.5,0.652762,0.2,2022-12-14,2024-12-31,580,87.0
+KA23,Basaveswaranagar,Karnataka,source file,True,14.586388,76.665051,587.0,0.6,0.60134,0.4,2022-12-13,2024-12-31,564,57.0
+KA24,Hubballi,Karnataka,source file,True,15.3579,75.138707,628.0,0.7,0.671487,0.1,2022-12-13,2024-12-31,649,69.0
+KA25,Bangalore,Karnataka,source file,True,12.96557,77.60625,917.0,0.5,0.640267,0.2,2023-04-21,2024-12-31,563,67.0
+KA26,Thimmalapura,Karnataka,source file,True,13.674438,77.286125,704.0,0.5,0.615679,0.2,2022-12-06,2024-12-31,565,104.0
+AS05,Guwahati,Assam,source file,True,26.107334,91.583266,52.0,0.3,0.597188,0.6,2022-12-20,2024-12-31,710,122.0
+AS06,Silchar,Assam,source file,True,24.824791,92.796341,27.0,0.3,0.774945,0.6,2023-01-13,2024-12-31,696,49.0
+AP11,Vijayawada,Andhra Pradesh,source file,True,16.508254,80.639119,24.0,0.4,0.41791,0.8,2023-01-21,2024-12-31,457,62.0
+UN85,Unknown city (KSPCB network),Karnataka,pollution board name,False,,,,,,,2023-02-02,2024-12-31,624,68.0
+UN86,Unknown city (CECB network),Chhattisgarh,pollution board name,False,,,,,,,2023-01-14,2024-12-31,669,75.0
+HR13,Sonipat,Haryana,source file,True,28.9262837,77.05630078,218.0,0.6,0.0,0.6,2023-01-18,2024-12-31,659,101.0
+KL21,Nellikampoil,Kerala,source file,True,12.049148,75.665408,54.0,0.4,0.866559,0.9,2023-01-25,2024-12-31,410,68.0
+HR14,CECB,Haryana,source file,True,28.925459,77.056589,218.0,0.6,0.0,0.6,2023-01-21,2024-12-25,395,83.0
+AP12,Cuddapah,Andhra Pradesh,source file,True,14.477234,78.826904,134.0,0.4,0.43116,0.8,2023-01-25,2024-12-31,530,59.0
+KA27,Hubballi,Karnataka,source file,True,15.351737,75.142783,633.0,0.7,0.671565,0.1,2023-02-11,2024-12-31,689,119.0
+RJ11,Nagar,Rajasthan,source file,True,27.42397,77.09922,204.0,0.3,0.0,0.95,2023-02-02,2024-12-31,672,132.0
+MH44,Pune,Maharashtra,source file,True,18.511597,73.927133,562.0,0.6,0.546713,0.4,2023-02-04,2024-12-31,692,149.5
+UN87,Unknown city (RSPCB network),Rajasthan,pollution board name,False,,,,,,,2023-02-16,2024-12-31,610,125.0
+RJ12,Dholpur,Rajasthan,source file,True,26.69286,77.87968,170.0,0.2,0.0,0.95,2023-02-08,2024-12-31,623,122.0
+RJ13,Nayapura,Rajasthan,source file,True,24.935398,76.36967,268.0,0.3,0.0,0.95,2023-02-04,2024-12-31,697,120.0
+RJ14,Nagar Fort,Rajasthan,source file,True,25.90267,75.827373,298.0,0.3,0.0,0.95,2023-02-04,2024-12-31,610,136.0
+UN88,Rishikesh,Uttarakhand,city name,True,30.124643,78.316547,344.0,0.9,0.0,0.9,2023-02-10,2024-12-31,658,62.0
+UP39,Rajapur,Uttar Pradesh,source file,True,25.38366,81.147729,108.0,0.2,0.0,0.95,2023-02-14,2024-12-31,576,97.0
+UN89,Unknown city (RSPCB network),Rajasthan,pollution board name,False,,,,,,,2023-02-09,2024-12-31,600,93.0
+AS07,Nagaon,Assam,source file,True,26.349374,92.68446,72.0,0.3,0.606956,0.6,2023-02-08,2024-12-31,637,93.0
+RJ15,Kota,Rajasthan,source file,True,25.157328,75.853084,277.0,0.3,0.0,0.95,2023-02-09,2024-12-31,690,116.0
+MP14,Bhopal,Madhya Pradesh,source file,True,23.235467,77.435763,499.0,0.4,0.0,0.4,2023-02-22,2024-12-31,625,105.0
+RJ16,Rati Mahuri,Rajasthan,source file,True,23.204794,74.402447,264.0,0.4,0.18273,0.4,2023-03-01,2024-12-31,649,116.0
+UN90,Unknown city (RSPCB network),Rajasthan,pollution board name,False,,,,,,,2023-03-01,2024-12-31,655,122.0
+UN91,Unknown city (RSPCB network),Rajasthan,pollution board name,False,,,,,,,2023-03-01,2024-12-31,657,138.0
+TG15,Railway Colony,Telangana,source file,True,16.709292,79.637602,96.0,0.4,0.321366,0.8,2023-03-01,2024-12-31,654,104.0
+TN32,Housing Unit,Tamil Nadu,source file,True,11.507146,77.22099,239.0,0.4,0.777285,0.4,2023-03-05,2024-12-31,624,160.0
+UN92,Unknown city (RSPCB network),Rajasthan,pollution board name,False,,,,,,,2023-03-01,2024-12-31,615,111.0
+RJ17,Indrapura,Rajasthan,source file,True,28.190171,75.389875,312.0,0.6,0.0,0.5,2023-03-08,2024-12-31,661,137.0
+RJ18,RSPCB,Rajasthan,source file,True,25.038876,73.879661,544.0,0.5,0.10108,0.2,2023-03-14,2024-12-31,631,86.0
+RJ19,Ganganagar,Rajasthan,source file,True,29.902565,73.86661,175.0,0.3,0.0,0.6,2023-03-07,2024-12-30,607,190.0
+RJ20,Jhalamand,Rajasthan,source file,True,26.259728,74.270355,391.0,0.3,0.0,0.8,2023-03-14,2024-12-31,650,116.0
+UP40,Ram Nagar,Uttar Pradesh,source file,True,25.798885,81.246451,109.0,0.2,0.0,0.95,2023-03-07,2024-12-31,654,101.0
+RJ21,Harjan Pura,Rajasthan,source file,True,27.635847,75.728043,485.0,0.3,0.0,0.95,2023-03-07,2024-12-31,654,126.5
+KA28,RSPCB,Karnataka,source file,True,16.348351,74.394655,786.0,0.6,0.661901,0.4,2023-03-07,2024-12-31,594,97.0
+UN93,Unknown city (RSPCB network),Rajasthan,pollution board name,False,,,,,,,2023-03-11,2024-12-31,649,102.0
+RJ22,Jaipur,Rajasthan,source file,True,26.86262,75.76326,404.0,0.3,0.0,0.95,2023-03-17,2024-12-31,618,133.5
+RJ23,Jodhpur,Rajasthan,source file,True,26.295444,73.083788,217.0,0.4,0.081252,0.4,2023-04-11,2024-12-31,626,111.0
+RJ24,Jaipur,Rajasthan,source file,True,26.805384,75.810688,370.0,0.3,0.0,0.95,2023-03-17,2024-12-31,618,118.0
+RJ25,Jaipur,Rajasthan,source file,True,26.97878,75.774344,464.0,0.3,0.0,0.95,2023-06-14,2024-12-31,555,143.0
+UN94,Unknown city (KSPCB network),Karnataka,pollution board name,False,,,,,,,2023-04-14,2024-12-31,538,70.0
+MH45,Db Gavalinagar,Maharashtra,source file,True,18.290126,74.525829,605.0,0.6,0.513361,0.4,2023-06-24,2024-12-31,544,97.0
+MH46,Pimpri-Chinchwad,Maharashtra,source file,True,18.59932,73.763599,572.0,0.6,0.553823,0.4,2023-04-29,2024-12-31,579,97.0
+MH47,Pimpri-Chinchwad,Maharashtra,source file,True,18.609907,73.769245,579.0,0.6,0.552623,0.4,2023-05-16,2024-12-27,534,100.0
+MH48,Pune,Maharashtra,source file,True,18.541901,73.829616,589.0,0.6,0.552433,0.4,2023-05-23,2024-12-31,474,77.0
+MH49,Pune,Maharashtra,source file,True,18.506387,73.863377,567.0,0.6,0.552263,0.4,2023-06-13,2024-12-31,536,95.5
+MH50,Wadgaon,Maharashtra,source file,True,16.835653,74.310194,573.0,0.6,0.634118,0.4,2023-04-25,2024-12-31,584,91.5
+MH51,Kolhapur,Maharashtra,source file,True,16.713779,74.241941,573.0,0.6,0.648337,0.4,2023-04-25,2024-12-31,526,90.5
+RJ26,Bhilwara,Rajasthan,source file,True,25.327839,74.633487,423.0,0.3,0.021112,0.8,2023-05-04,2024-12-31,550,101.0
+RJ27,Bundi,Rajasthan,source file,True,25.448235,75.635376,350.0,0.3,0.0,0.95,2023-04-27,2024-12-31,598,126.5
+RJ28,Jaisalmer,Rajasthan,source file,True,26.912437,70.908002,237.0,0.4,0.214057,0.4,2023-04-27,2024-12-31,610,117.0
+RJ29,Jodhpur,Rajasthan,source file,True,26.316232,73.049519,241.0,0.4,0.08259,0.4,2023-04-27,2024-12-31,609,99.0
+MH52,Sangli,Maharashtra,source file,True,16.864039,74.591151,555.0,0.6,0.60902,0.4,2023-06-13,2024-12-31,530,79.0
+UN95,Unknown city (RSPCB network),Rajasthan,pollution board name,False,,,,,,,2023-05-16,2024-12-31,583,109.0
+MH53,Solapur,Maharashtra,source file,True,17.651816,75.909179,482.0,0.5,0.445315,0.7,2023-06-13,2024-12-31,557,95.0
+MH54,Solapur,Maharashtra,source file,True,17.685435,75.90056,460.0,0.5,0.443671,0.7,2023-05-16,2024-12-31,546,90.0
+RJ30,Nagaur,Rajasthan,source file,True,27.196966,73.723644,295.0,0.4,0.0,0.4,2023-05-19,2024-12-31,577,122.0
+MH55,Nashik,Maharashtra,source file,True,19.95797,73.779706,611.0,0.6,0.457099,0.5,2023-05-23,2024-12-31,577,74.0
+UN96,Unknown city (MPCB network),Maharashtra,pollution board name,False,,,,,,,2023-05-23,2024-12-31,549,78.0
+MH56,Ambad,Maharashtra,source file,True,20.365045,73.6515,735.0,0.6,0.439127,0.4,2023-06-15,2024-12-31,523,85.0
+MH57,Nashik,Maharashtra,source file,True,20.011325,73.804023,583.0,0.6,0.451445,0.5,2023-05-24,2024-12-31,533,75.0
+MH58,Kamble Tarf Mahad,Maharashtra,source file,True,18.080348,73.469386,19.0,0.4,0.614442,0.8,2023-06-27,2024-12-31,529,83.0
+MH59,Akola,Maharashtra,source file,True,20.704737,77.005973,296.0,0.4,0.142531,0.4,2023-06-13,2024-12-31,561,95.0
+WB14,MPCB,West Bengal,source file,True,24.078236,88.284915,21.0,0.2,0.510672,0.95,2023-06-07,2024-12-31,437,107.0
+MH60,Shivnerinagar,Maharashtra,source file,True,20.53852,74.487612,431.0,0.5,0.359163,0.6,2023-06-01,2024-12-31,574,92.0
+MH61,Wadgaon Kolhati,Maharashtra,source file,True,19.80933,75.233491,525.0,0.6,0.349227,0.4,2023-06-15,2024-12-31,539,96.0
+UN97,Unknown city (MPCB network),Maharashtra,pollution board name,False,,,,,,,2023-06-13,2024-12-31,453,119.0
+UN98,Unknown city (MPCB network),Maharashtra,pollution board name,False,,,,,,,2023-06-13,2024-12-31,554,106.0
+TN33,Old Batlagundu,Tamil Nadu,source file,True,10.153448,77.740932,249.0,0.4,0.832595,0.4,2023-06-13,2024-12-30,516,100.0
+MH62,Ambazari,Maharashtra,source file,True,21.052899,78.836384,450.0,0.4,0.0,0.4,2023-06-13,2024-12-31,563,99.0
+MH63,Nagpur,Maharashtra,source file,True,21.140517,79.055453,321.0,0.4,0.0,0.4,2023-06-13,2024-12-31,478,94.0
+UN99,Unknown city (MPCB network),Maharashtra,pollution board name,False,,,,,,,2023-06-13,2024-12-31,477,104.0
+TG16,Bhainsa,Telangana,source file,True,19.107409,77.962554,360.0,0.5,0.175206,0.6,2023-06-18,2024-12-31,485,102.0
+MH64,Nagpur,Maharashtra,source file,True,21.143468,79.107271,304.0,0.4,0.0,0.4,2023-06-20,2024-12-31,557,107.0
+MH65,Thane,Maharashtra,source file,True,19.275384,72.968892,19.0,0.3,0.570882,0.6,2023-06-26,2024-12-31,437,96.0
+MH66,Sai,Maharashtra,source file,True,19.1686,73.225401,29.0,0.4,0.557563,0.8,2023-06-17,2024-12-31,534,109.0
+MH67,Navi Mumbai,Maharashtra,source file,True,19.043633,73.018544,11.0,0.4,0.583124,0.8,2023-07-23,2024-12-31,502,103.0
+MH68,Mira-Bhayandar,Maharashtra,source file,True,19.293375,72.862263,5.0,0.3,0.578314,0.6,2023-06-24,2024-12-31,531,82.0
+MH69,Deopur,Maharashtra,source file,True,19.866147,74.152419,576.0,0.6,0.43327,0.4,2023-06-20,2024-12-31,540,104.5
+MH70,Mahatma Fule Nagar,Maharashtra,source file,True,20.442992,74.326856,547.0,0.6,0.37889,0.4,2023-06-28,2024-12-31,529,107.0
+MH71,Ambe Trf Taloja,Maharashtra,source file,True,19.074984,73.179059,39.0,0.4,0.567965,0.8,2023-07-25,2024-12-31,434,104.5
+MH72,Navi Mumbai,Maharashtra,source file,True,19.019015,73.039207,24.0,0.4,0.583243,0.8,2023-06-20,2024-12-31,540,98.0
+MH73,Navi Mumbai,Maharashtra,source file,True,19.043633,73.018544,11.0,0.4,0.583124,0.8,2023-06-17,2024-12-31,536,108.0
+MH74,Mira-Bhayandar,Maharashtra,source file,True,19.296521,72.849324,2.0,0.3,0.579162,0.6,2023-06-27,2024-12-31,523,93.0
+MH75,Mumbai,Maharashtra,source file,True,19.185289,72.835808,6.0,0.3,0.588012,0.6,2023-07-22,2024-12-31,497,65.0
+MH76,Virar,Maharashtra,source file,True,19.438275,72.793906,4.0,0.3,0.573625,0.6,2023-07-23,2024-12-31,516,99.0
+MH77,Boisar,Maharashtra,source file,True,19.791863,72.761075,15.0,0.3,0.551561,0.6,2023-06-24,2024-12-31,384,97.5
+MH78,Mumbai,Maharashtra,source file,True,19.071451,72.882268,7.0,0.3,0.592349,0.6,2023-06-24,2024-12-31,541,100.0
+MH79,Mumbai,Maharashtra,source file,True,19.062448,72.900598,9.0,0.3,0.59147,0.6,2023-06-20,2024-12-31,525,78.0
+UN100,Unknown city (MPCB network),Maharashtra,pollution board name,False,,,,,,,2023-07-23,2024-12-31,517,108.0
+MH80,Bhiwandi,Maharashtra,source file,True,19.314341,73.076415,9.0,0.4,0.55946,0.8,2023-06-21,2024-12-31,493,100.0
+MH81,Mumbai,Maharashtra,source file,True,19.056032,72.845088,6.0,0.3,0.596466,0.6,2023-06-21,2024-12-31,539,87.0
+MH82,Navi Mumbai,Maharashtra,source file,True,19.043633,73.018544,11.0,0.4,0.583124,0.8,2023-06-27,2024-12-31,497,97.0
+MP15,Suhagi,Madhya Pradesh,source file,True,23.224525,79.958908,389.0,0.4,0.0,0.4,2023-06-23,2024-12-31,527,108.0
+MP16,Jabalpur,Madhya Pradesh,source file,True,23.145522,79.918153,421.0,0.4,0.0,0.4,2023-07-04,2024-12-31,489,100.0
+AP13,Vijayawada,Andhra Pradesh,source file,True,16.509418,80.612137,28.0,0.4,0.415588,0.8,2023-09-01,2024-12-31,464,64.0
+MH83,Bhoiwada,Maharashtra,source file,True,16.806435,73.948309,607.0,0.6,0.665792,0.4,2023-09-05,2024-12-31,463,100.0
+MP17,Indore,Madhya Pradesh,source file,True,22.706765,75.88078,565.0,0.5,0.096907,0.3,2023-12-29,2024-12-31,351,61.0
+MP18,Indore,Madhya Pradesh,source file,True,22.677002,75.856134,564.0,0.6,0.100932,0.5,2023-12-22,2024-12-31,300,60.0
+MP19,Indore,Madhya Pradesh,source file,True,22.727988,75.824085,556.0,0.5,0.100044,0.3,2023-12-27,2024-12-31,330,62.0
+MP20,Indore,Madhya Pradesh,source file,True,22.705243,75.864121,555.0,0.5,0.098362,0.3,2024-09-20,2024-12-31,65,106.0
+KL22,Konnakkuzhi Jn,Kerala,source file,True,10.300725,76.421662,24.0,0.4,0.930851,0.8,2023-10-26,2024-12-31,429,136.0
+OR08,Bhubaneswar,Odisha,source file,True,20.242471,85.832328,30.0,0.4,0.578632,0.95,2023-10-28,2024-12-31,402,104.0
+OR09,Cuttack,Odisha,source file,True,20.479585,85.821934,27.0,0.4,0.561272,0.9,2023-11-01,2024-12-31,422,100.5
+TN34,OSPCB,Tamil Nadu,source file,True,12.95219,80.141168,30.0,0.4,0.631212,0.8,2023-10-28,2024-12-31,421,114.0
+OR10,OSPCB,Odisha,source file,True,20.347925,85.841137,28.0,0.4,0.572016,0.95,2023-10-28,2024-12-31,421,107.0
+MH84,Mumbai,Maharashtra,source file,True,18.96515285,72.82523273,6.0,0.3,0.604393,0.6,2023-11-11,2024-12-31,406,85.5
+MH85,Mumbai,Maharashtra,source file,True,19.1147135,72.91641714,99.0,0.3,0.586535,0.6,2023-11-15,2024-12-31,285,102.0
+MH86,Mumbai,Maharashtra,source file,True,19.208706,72.839969,11.0,0.3,0.585982,0.6,2023-11-15,2024-12-31,371,69.0
+MH87,Mumbai,Maharashtra,source file,True,18.994665,72.855426,8.0,0.3,0.59987,0.6,2023-11-22,2024-12-31,352,94.5
+MH88,Mumbai,Maharashtra,source file,True,19.06234905,72.9188585,7.0,0.3,0.589974,0.6,2023-11-15,2024-12-31,390,78.0
+KL23,JMC,Kerala,source file,True,9.764251,76.499792,25.0,0.4,0.962933,0.8,2023-12-01,2024-12-31,334,97.0
+TN35,Nathampannai,Tamil Nadu,source file,True,10.389819,78.782611,96.0,0.3,0.803525,0.6,2024-10-09,2024-12-20,66,62.0
+TN36,Coimbatore,Tamil Nadu,source file,True,11.000486,76.967436,419.0,0.5,0.834875,0.6,2024-01-05,2024-12-31,200,50.0
+AP14,Vijayawada,Andhra Pradesh,source file,True,16.486003,80.672238,21.0,0.4,0.422212,0.8,2024-02-01,2024-12-31,239,62.0
+RJ31,Bhiwadi,Rajasthan,source file,True,28.202045,76.817954,252.0,0.6,0.0,0.5,2024-02-27,2024-12-31,288,149.0
+DL43,Delhi,Delhi,source file,True,28.634962,77.183751,238.0,0.7,0.0,0.8,2024-04-02,2024-12-31,230,119.5
+WB15,Asansol,West Bengal,source file,True,23.685173,86.975437,125.0,0.3,0.432607,0.6,2024-06-05,2024-12-31,199,82.0
+WB16,Khottadihi Colliery,West Bengal,source file,True,23.717803,87.213636,114.0,0.3,0.449459,0.6,2024-06-22,2024-12-31,178,102.5
+MH89,Tathawade,Maharashtra,source file,True,18.6030272,73.7494134,579.0,0.6,0.554733,0.4,2024-06-11,2024-12-31,203,93.0
+WB17,Howrah,West Bengal,source file,True,22.552914,88.300682,6.0,0.4,0.61688,0.9,2024-06-15,2024-12-31,166,71.5
+HR15,Satnali,Haryana,source file,True,28.369743,75.963402,296.0,0.6,0.0,0.5,2024-07-17,2024-12-31,164,113.0
+MH90,Pune,Maharashtra,source file,True,18.5334,73.81126,604.0,0.6,0.554518,0.4,2024-07-19,2024-12-31,121,79.0
+TN37,Ranipet,Tamil Nadu,source file,True,12.962446,79.30847,194.0,0.4,0.561615,0.8,2024-10-16,2024-12-31,69,64.0
+WB18,Durgapur,West Bengal,source file,True,23.553915,87.282194,91.0,0.3,0.466164,0.6,2024-09-03,2024-12-31,108,173.0
+WB19,Howrah,West Bengal,source file,True,22.59736,88.30575,7.0,0.4,0.614145,0.95,2024-10-16,2024-12-31,75,272.0
+UN001,Unknown city,Unassigned,not recoverable,False,,,,,,,2017-10-25,2024-12-31,2542,101.0

@@ -1,0 +1,29 @@
+[server]
+headless = true
+
+[client]
+toolbarMode = "viewer"
+
+[theme]
+font = "Inter:https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+headingFont = "Space Grotesk:https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&display=swap"
+baseRadius = "medium"
+showWidgetBorder = true
+
+[theme.dark]
+primaryColor = "#4CC3D1"
+backgroundColor = "#0D1117"
+secondaryBackgroundColor = "#161B22"
+textColor = "#E6EAF0"
+borderColor = "#2A313C"
+linkColor = "#4CC3D1"
+chartCategoricalColors = ["#4CC3D1", "#E07B39", "#A08AE6", "#9AA4B2", "#7FCB6B", "#E5B92E", "#F07167"]
+
+[theme.light]
+primaryColor = "#0E6B78"
+backgroundColor = "#F5F6F8"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#12161D"
+borderColor = "#E3E6EB"
+linkColor = "#0E6B78"
+chartCategoricalColors = ["#0E6B78", "#E07B39", "#7A5AC8", "#7D8693", "#3E9B4F", "#C99A0E", "#C0392B"]

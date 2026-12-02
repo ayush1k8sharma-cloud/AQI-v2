@@ -1,0 +1,4 @@
+# Extra packages to rebuild the data / retrain the models and run the tests
+-r requirements.txt
+scikit-learn==1.9.1
+pytest

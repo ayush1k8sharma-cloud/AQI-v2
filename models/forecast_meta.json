@@ -1,0 +1,164 @@
+{
+  "features": [
+    "aqi_today",
+    "aqi_yesterday",
+    "aqi_2days_ago",
+    "aqi_mean_3d",
+    "aqi_mean_7d",
+    "aqi_change_1d",
+    "pm25_today",
+    "pm10_today",
+    "no2_today",
+    "so2_today",
+    "co_today",
+    "o3_today",
+    "rh_today",
+    "ws_today",
+    "target_month",
+    "target_dow",
+    "target_doy_sin",
+    "target_doy_cos",
+    "station_typical_aqi",
+    "latitude",
+    "longitude",
+    "elevation_m",
+    "coastal_proximity",
+    "valley_factor",
+    "topo_complexity"
+  ],
+  "split": {
+    "train": "target days up to 2022",
+    "tune": "2023",
+    "test": "2024"
+  },
+  "rows": {
+    "train": 372665,
+    "tune": 135509,
+    "test": 155468
+  },
+  "best_iteration": 159,
+  "params": {
+    "objective": "regression_l1",
+    "learning_rate": 0.03,
+    "num_leaves": 63,
+    "min_child_samples": 50,
+    "subsample": 0.8,
+    "subsample_freq": 1,
+    "colsample_bytree": 0.8,
+    "reg_lambda": 1.0,
+    "verbose": -1,
+    "n_jobs": 2
+  },
+  "tune_scores": {
+    "mae": 23.065855395768967,
+    "rmse": 37.655855403217295,
+    "r2": 0.8232878310239717,
+    "category_accuracy": 0.7209705628408445,
+    "within_one_category": 0.9857500239836469
+  },
+  "test_scores": {
+    "model": {
+      "mae": 21.56765782431252,
+      "rmse": 35.17946742817246,
+      "r2": 0.8168876321001275,
+      "category_accuracy": 0.7269019991252219,
+      "within_one_category": 0.9875022512671418
+    },
+    "persistence": {
+      "mae": 22.835643768310547,
+      "rmse": 38.30160013944832,
+      "r2": 0.7829433679580688,
+      "category_accuracy": 0.7194856819409782,
+      "within_one_category": 0.9817776005351584
+    },
+    "climatology": {
+      "mae": 40.912010192871094,
+      "rmse": 59.63500636685637,
+      "r2": 0.4738110899925232,
+      "category_accuracy": 0.5291056680474439,
+      "within_one_category": 0.9342629994596959
+    }
+  },
+  "prediction_interval_80": {
+    "low": -32.14269631864733,
+    "high": 37.64779333310266
+  },
+  "season_mae": {
+    "Monsoon": {
+      "model": 14.4,
+      "persistence": 15.300000190734863
+    },
+    "Post-monsoon": {
+      "model": 25.9,
+      "persistence": 27.200000762939453
+    },
+    "Summer": {
+      "model": 20.8,
+      "persistence": 22.600000381469727
+    },
+    "Winter": {
+      "model": 28.2,
+      "persistence": 29.399999618530273
+    }
+  },
+  "confusion_matrix": {
+    "labels": [
+      "Good",
+      "Satisfactory",
+      "Moderate",
+      "Poor",
+      "Very Poor",
+      "Severe"
+    ],
+    "matrix": [
+      [
+        16929,
+        7468,
+        296,
+        8,
+        0,
+        0
+      ],
+      [
+        3347,
+        42017,
+        9536,
+        176,
+        21,
+        0
+      ],
+      [
+        122,
+        7129,
+        43662,
+        3780,
+        332,
+        1
+      ],
+      [
+        5,
+        136,
+        4560,
+        5345,
+        1019,
+        8
+      ],
+      [
+        2,
+        42,
+        705,
+        2682,
+        4492,
+        271
+      ],
+      [
+        0,
+        2,
+        15,
+        72,
+        723,
+        565
+      ]
+    ]
+  }
+}

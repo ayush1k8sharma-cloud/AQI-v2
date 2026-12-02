@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.env
+.streamlit/secrets.toml
+# raw station CSVs are ~8 GB: keep them out of git (see README)
+raw/
+*.csv.gz
+.DS_Store
